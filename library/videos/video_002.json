@@ -1,0 +1,655 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Why You Keep Putting Off Replies to People You Care About",
+  "theme": "Everyday Psychology",
+  "topic_angle": "The emotional friction behind delayed messages: perceived obligation, uncertainty, and the pressure to respond perfectly.",
+  "style": "story",
+  "thumb_text": "WHY YOU DON'T REPLY",
+  "thumb_highlight": "DON'T REPLY",
+  "long": {
+    "title": "Why You Keep Putting Off Replies to People You Care About",
+    "narration": "A message arrives from someone you genuinely like. You read it while waiting for the kettle to boil and think, I will answer properly in a minute. An hour passes. Then a day. Now the reply feels so overdue that opening the conversation has become uncomfortable. From the outside, it can look like indifference. Inside, it may feel completely different. You care about the person, you want to respond warmly, and you may even think about the message several times. Yet each time you consider replying, a small sense of pressure appears. One reason is that a message can become more than a message. It can feel like a task with an invisible standard attached. You do not just need to say something; you want to say the right thing, sound interested, avoid misunderstanding, and perhaps explain why you took so long. The imagined response becomes larger than the simple action of typing a few words. This is especially likely when the conversation matters. A message from a close friend may carry more emotional weight than a routine notification. You may want to be thoughtful, but that desire can make an ordinary reply feel like a performance. The more you care about getting it right, the easier it can be to delay starting. Uncertainty also plays a part. Perhaps the person has shared difficult news and you are unsure what to say. Maybe they asked a question that requires a decision. Or perhaps their message contains several topics, and you feel you need enough time to answer all of them. When the next step is unclear, postponing can provide temporary relief. That relief can accidentally strengthen the habit. You avoid the conversation, and for a moment the pressure disappears. Your brain registers that avoidance as a way to feel better. Later, however, the unanswered message may create more guilt and more pressure, making the next attempt even harder. Imagine a friend who asks whether you are free next weekend. You do not know your schedule yet, so you leave the message unread in your mind, even if the screen says it has been read. Days later, you feel awkward because you have not answered. Now you are not only deciding about the weekend; you are also trying to repair the delay. A small change is to separate the reply from the perfect reply. If you need time, a brief honest message can keep the connection open: I saw this and want to give it a proper answer. I will get back to you tomorrow. That is not a failure of communication. It is a clear response that sets a realistic expectation. You can also lower the starting threshold. Instead of composing a complete answer in your head, open the conversation and identify the one thing the person needs to know. If the message is complicated, answer the immediate question first and leave the longer discussion for a better moment. It may help to distinguish between messages that need care and messages that need speed. A sensitive conversation deserves attention. A simple confirmation usually does not. Treating every notification as equally urgent can make communication feel like an endless queue of demands. If this is helping you recognise a familiar pattern, consider liking the video and subscribing. It supports the channel and helps more people find these practical explanations. There is also a boundary worth remembering: being a caring person does not require being instantly available. You are allowed to work, rest, concentrate, and have time away from your phone. The goal is not to answer every message immediately. It is to communicate clearly enough that silence does not become the only way you manage pressure. If you have delayed replying to someone you care about, the most useful question may not be, Why am I so bad at messages? It may be, What has made this reply feel bigger than it really is? Sometimes the answer is uncertainty. Sometimes it is perfectionism. Sometimes you simply need a quieter moment. A thoughtful relationship is built through patterns of care, not one perfectly worded message. If you recognise this experience, share what makes replying difficult in the comments. Next time, we will look at why compliments can make people feel unexpectedly awkward.",
+    "description": "An accessible explanation of the emotional friction behind delayed messages: perceived obligation, uncertainty, and the pressure to respond perfectly. This video explores a familiar experience, explains the psychology behind it, and offers practical ways to understand it without self-judgment. General educational content, not therapy or medical advice. Subscribe to Mind Explained for thoughtful lessons about everyday psychology.",
+    "tags": [
+      "psychology",
+      "everyday psychology",
+      "self awareness",
+      "behavioral psychology",
+      "personal growth",
+      "emotional well being",
+      "mind explained"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A message arrives from someone you genuinely like.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window in a quiet moment",
+          "expression": "neutral",
+          "background": "cafe",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "You read it while waiting for the kettle to boil and think, I will answer properly in a minute. An hour passes.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "pausing beside a desk with a phone nearby",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Then a day. Now the reply feels so overdue that opening the conversation has become uncomfortable. From the outside, it can look like indifference.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking alone through a familiar everyday setting",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Inside, it may feel completely different.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "writing a brief note in a journal",
+          "expression": "hopeful",
+          "background": "street",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "You care about the person, you want to respond warmly, and you may even think about the message several times.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa after a demanding day",
+          "expression": "thoughtful",
+          "background": "park",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Yet each time you consider replying, a small sense of pressure appears. One reason is that a message can become more than a message.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking at a laptop with a reflective expression",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "It can feel like a task with an invisible standard attached. You do not just need to say something;",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting quietly and looking thoughtful",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "you want to say the right thing, sound interested, avoid misunderstanding, and perhaps explain why you took so long.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "studying a small detail with a concerned expression",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The imagined response becomes larger than the simple action of typing a few words. This is especially likely when the conversation matters.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window in a quiet moment",
+          "expression": "relieved",
+          "background": "cafe",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "A message from a close friend may carry more emotional weight than a routine notification.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "pausing beside a desk with a phone nearby",
+          "expression": "hopeful",
+          "background": "bedroom",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "You may want to be thoughtful, but that desire can make an ordinary reply feel like a performance.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking alone through a familiar everyday setting",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "The more you care about getting it right, the easier it can be to delay starting. Uncertainty also plays a part.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "writing a brief note in a journal",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Perhaps the person has shared difficult news and you are unsure what to say. Maybe they asked a question that requires a decision.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa after a demanding day",
+          "expression": "neutral",
+          "background": "park",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Or perhaps their message contains several topics, and you feel you need enough time to answer all of them.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking at a laptop with a reflective expression",
+          "expression": "tired",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "When the next step is unclear, postponing can provide temporary relief. That relief can accidentally strengthen the habit.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting quietly and looking thoughtful",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "You avoid the conversation, and for a moment the pressure disappears. Your brain registers that avoidance as a way to feel better.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "studying a small detail with a concerned expression",
+          "expression": "hopeful",
+          "background": "office",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Later, however, the unanswered message may create more guilt and more pressure, making the next attempt even harder.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window in a quiet moment",
+          "expression": "thoughtful",
+          "background": "cafe",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Imagine a friend who asks whether you are free next weekend.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "pausing beside a desk with a phone nearby",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "You do not know your schedule yet, so you leave the message unread in your mind, even if the screen says it has been read.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking alone through a familiar everyday setting",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Days later, you feel awkward because you have not answered.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "writing a brief note in a journal",
+          "expression": "tired",
+          "background": "street",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Now you are not only deciding about the weekend; you are also trying to repair the delay.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa after a demanding day",
+          "expression": "relieved",
+          "background": "park",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "A small change is to separate the reply from the perfect reply.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking at a laptop with a reflective expression",
+          "expression": "hopeful",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "If you need time, a brief honest message can keep the connection open: I saw this and want to give it a proper answer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting quietly and looking thoughtful",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "I will get back to you tomorrow. That is not a failure of communication. It is a clear response that sets a realistic expectation.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "studying a small detail with a concerned expression",
+          "expression": "worried",
+          "background": "office",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "You can also lower the starting threshold.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window in a quiet moment",
+          "expression": "neutral",
+          "background": "cafe",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Instead of composing a complete answer in your head, open the conversation and identify the one thing the person needs to know.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "pausing beside a desk with a phone nearby",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If the message is complicated, answer the immediate question first and leave the longer discussion for a better moment.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking alone through a familiar everyday setting",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "It may help to distinguish between messages that need care and messages that need speed. A sensitive conversation deserves attention.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "writing a brief note in a journal",
+          "expression": "hopeful",
+          "background": "street",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "A simple confirmation usually does not. Treating every notification as equally urgent can make communication feel like an endless queue of demands.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa after a demanding day",
+          "expression": "thoughtful",
+          "background": "park",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you recognise a familiar pattern, consider liking the video and subscribing.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking at a laptop with a reflective expression",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "It supports the channel and helps more people find these practical explanations.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting quietly and looking thoughtful",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "There is also a boundary worth remembering: being a caring person does not require being instantly available.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "studying a small detail with a concerned expression",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "You are allowed to work, rest, concentrate, and have time away from your phone. The goal is not to answer every message immediately.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window in a quiet moment",
+          "expression": "relieved",
+          "background": "cafe",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "It is to communicate clearly enough that silence does not become the only way you manage pressure.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "pausing beside a desk with a phone nearby",
+          "expression": "hopeful",
+          "background": "bedroom",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If you have delayed replying to someone you care about, the most useful question may not be, Why am I so bad at messages?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking alone through a familiar everyday setting",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "It may be, What has made this reply feel bigger than it really is? Sometimes the answer is uncertainty. Sometimes it is perfectionism.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "writing a brief note in a journal",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Sometimes you simply need a quieter moment. A thoughtful relationship is built through patterns of care, not one perfectly worded message.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa after a demanding day",
+          "expression": "neutral",
+          "background": "park",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If you recognise this experience, share what makes replying difficult in the comments.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking at a laptop with a reflective expression",
+          "expression": "tired",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Next time, we will look at why compliments can make people feel unexpectedly awkward.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting quietly and looking thoughtful",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "cinematic close-up of an adult looking at a phone with an unread message, person positioned on the right, uncluttered left side",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Why You Keep Putting Off Replies to People You Care About #Shorts",
+    "narration": "You have read a kind message from a friend, but somehow answering it feels like a task you need to prepare for. The longer you wait, the heavier the reply can become. Sometimes you are not avoiding the person; you are avoiding the pressure to sound perfect, explain the delay, and answer every detail at once. A simple message saying you saw it and will reply properly tomorrow can keep the connection open. Caring does not require instant availability. For the full explanation of why messages become emotionally difficult, watch the complete video on my channel. Follow for more everyday psychology.",
+    "description": "A short explanation of an everyday psychological experience. Watch the full video on Mind Explained for the complete breakdown. #Psychology #Shorts",
+    "tags": [
+      "psychology",
+      "everyday psychology",
+      "shorts",
+      "self awareness"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You have read a kind message from a friend, but somehow answering it feels like a task you need to prepare for.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "looking thoughtful at a desk",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "The longer you wait, the heavier the reply can become. Sometimes you are not avoiding the person;",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "walking through a calm everyday setting",
+          "expression": "peaceful",
+          "background": "street",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "you are avoiding the pressure to sound perfect, explain the delay, and answer every detail at once.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "writing a note in a journal",
+          "expression": "hopeful",
+          "background": "park",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "A simple message saying you saw it and will reply properly tomorrow can keep the connection open.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa and reflecting",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Caring does not require instant availability.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "looking at a phone with a thoughtful expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "For the full explanation of why messages become emotionally difficult, watch the complete video on my channel.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "taking a quiet pause beside a window",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Follow for more everyday psychology.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "looking forward with a calm expression",
+          "expression": "peaceful",
+          "background": "cafe",
+          "objects": [
+            "door"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "vertical cinematic portrait of an adult looking at a phone with a thoughtful expression",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": [
+        "phone"
+      ]
+    }
+  }
+}
