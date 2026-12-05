@@ -54,6 +54,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           TTS_VOICE: en-GB-SoniaNeural
+          YT_PRIVACY_STATUS: private
 
       - name: Commit package usage and history
         if: success()
