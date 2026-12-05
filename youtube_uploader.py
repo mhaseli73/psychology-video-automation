@@ -10,8 +10,9 @@ from googleapiclient.http import MediaFileUpload
 from common import load_json, save_json
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
-DISCLAIMER = ("Disclaimer: This video is for educational purposes only and is not "
-              "financial, investment, tax or legal advice.")
+# PSYCHOLOGY DISCLAIMER
+DISCLAIMER = ("Disclaimer: This video is for educational and informational purposes only. "
+              "It is not a substitute for professional psychological or medical advice.")
 STATE_FILE = Path("output/uploaded.json")
 
 
@@ -127,7 +128,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
                 media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg"),
             ).execute()
             print("Thumbnail set successfully!")
-        except Exception as error:  # noqa: BLE001  (channel may not be verified for thumbnails)
+        except Exception as error:  # noqa: BLE001
             print(f"Warning: failed to upload thumbnail: {error}")
 
     return video_id
@@ -154,15 +155,25 @@ def main():
     # --- LONG VIDEO ---
     long_video = output_dir / "long_final_video.mp4"
     if "long" not in state and long_video.exists():
-        # The old code ignored the SEO title/description/tags that Gemini wrote and used
-        # "<whole topic> Explained", which was often over 100 characters.
         script = read_script(output_dir, "long")
         title = script.get("title") or f"{topic} Explained"
+        
+        # 1. Extract AI tags and create dynamic hashtags
+        ai_tags = script.get("tags") or []
+        hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
+        if not hashtags:
+            hashtags = "#psychology #mindset #mentalhealth"
+            
+        # 2. Put HASHTAGS at the TOP so YouTube doesn't slice them
         description = (
-            (script.get("description") or f"In this video, we explore {angle}.")
-            + f"\n\n{DISCLAIMER}\n\n#finance #money #explained"
+            f"{hashtags}\n\n"
+            + (script.get("description") or f"In this video, we explore {angle}.")
+            + f"\n\n{DISCLAIMER}"
         )
-        tags = (script.get("tags") or []) + ["finance", "money", "explained", "personal finance"]
+        
+        # 3. Combine AI tags with Psychology base tags for backend SEO
+        tags = ai_tags + ["psychology", "mindset", "self improvement", "mental health"]
+        
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
                                      output_dir / "long_thumbnail.jpg", is_short=False)
         save_json(STATE_FILE, state)
@@ -171,12 +182,26 @@ def main():
     short_video = output_dir / "short_final_video.mp4"
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
-        title = script.get("title") or "Don't make this money mistake!"
-        description = script.get("description") or f"A quick lesson on {topic}. {angle}"
+        title = script.get("title") or "Don't make this mistake!"
+        
+        # 1. Extract AI tags and create dynamic hashtags
+        ai_tags = script.get("tags") or []
+        hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
+        if not hashtags:
+            hashtags = "#shorts #psychology"
+            
+        # 2. Put HASHTAGS at the TOP
+        description = (
+            f"#shorts {hashtags}\n\n"
+            + (script.get("description") or f"A quick lesson on {topic}. {angle}")
+        )
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
-        description += f"\n\n{DISCLAIMER}\n\n#shorts #finance #money"
-        tags = (script.get("tags") or []) + ["shorts", "finance", "money"]
+        description += f"\n\n{DISCLAIMER}"
+        
+        # 3. Combine AI tags with Psychology base tags
+        tags = ai_tags + ["shorts", "psychology", "mindset"]
+        
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
         save_json(STATE_FILE, state)
