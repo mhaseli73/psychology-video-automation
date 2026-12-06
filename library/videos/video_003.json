@@ -1,0 +1,653 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "You Are Not Lazy: The Real Reason You Keep Putting Things Off",
+  "theme": "Everyday Psychology",
+  "topic_angle": "Procrastination as a way of avoiding uncomfortable feelings rather than a lack of discipline",
+  "style": "myth_vs_fact",
+  "thumb_text": "NOT LAZY",
+  "thumb_highlight": "LAZY",
+  "long": {
+    "title": "You Are Not Lazy: The Real Reason You Keep Putting Things Off",
+    "narration": "It is Sunday afternoon, and one email has sat open on your screen since breakfast. Meanwhile, you have wiped the counters and watered a plant that was fine. You are not relaxing. You are not working. You are stuck in the strangest place of all, and the guilt is growing. Most of us were taught a simple explanation for this: you are lazy, or you are bad at managing time. But many psychologists see it differently. They describe procrastination less as a time problem, and more as a feelings problem. The email is not hard to write. What is hard is the feeling it brings: the worry about getting it wrong. A task can trigger boredom, self-doubt, fear of judgment, or a heavy sense of overwhelm. Your brain wants those feelings gone. So it does the quickest thing available. It steers you toward something easier, and for a moment, you feel relief. That relief is the catch. Your brain notices that avoiding made you feel better, and quietly learns to do it again. It becomes a loop: the task feels bad, you avoid it, you feel relief, and the task waits, bigger than before. Then guilt arrives, adding a second uncomfortable feeling on top of the first. Now the task feels even heavier to touch. Researchers also describe a pull toward the present: what feels good now often beats what helps later. It can feel as if future you is a stranger who will cope better. Present you just wants to feel okay. That is why shouting at yourself rarely works. Harsh self-criticism adds more bad feeling, and that is what you are escaping. None of this makes you broken. It makes you a person with an ordinary, protective brain doing a clumsy job. It also explains why delay often shows up around things that matter. When the stakes feel high, so do the feelings. Fear of failing, or of not being good enough, can make even a small step feel risky. And perfectionism joins in, whispering that if you cannot do it perfectly, you should not begin at all. If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people. So what can help? Try asking a different question. Not, why am I so lazy, but what feeling am I avoiding? Simply naming it, whether dread, boredom, or doubt, can loosen its hold. You are no longer driven by it blindly. Next, make the first step ridiculously small. Not write the report, but open the document and write one messy sentence. Many people find that starting is the hardest part, and that the feeling eases once they are in motion. You can also give yourself permission to do it badly. A rough first draft is far easier to fix than a blank page. Some people set a timer for five minutes, promising they may stop afterwards. Often they keep going, because starting feels safer. It also helps to change the setting. Put the phone in another room, where distractions have less power. And when you do put something off, try kindness instead of attack. Some research suggests it makes starting next time easier. Talk to yourself the way you would talk to a friend who is struggling with the same task. A friend would say: that sounds hard, let us just begin with one small thing. You deserve that voice too. It can also help to tell someone what you are working on. A little gentle accountability makes the task feel shared. And when you finish, even something small, pause and let yourself feel the relief of having begun. That is how the loop slowly changes direction. The relief now comes from doing, not avoiding. You are not lazy. You are a person who has been protecting yourself from an uncomfortable feeling. And the way out is not more pressure. It is more understanding, and one small, imperfect step at a time. The email may never be your favorite thing to write. But it can become something you simply do, without a battle. If this resonated with you, leave a comment and tell me what task you keep avoiding. I read every single one. And stick around: next time we are looking at Why You Feel Like a Fraud Right After You Succeed.",
+    "description": "One email has been open on your screen since breakfast, and you have cleaned the whole kitchen to avoid it. This video looks at why that happens, and why many psychologists see procrastination less as laziness and more as a way of avoiding uncomfortable feelings.\n\nWe explore the loop of avoidance and relief, why guilt makes the next task heavier, and why our brains lean toward what feels good right now. You will see why high-stakes tasks often trigger the most delay, and why harsh self-criticism rarely helps.\n\nYou will also find gentle, practical perspectives for starting: naming the feeling, making the first step very small, allowing a rough first draft, and treating yourself with kindness. This video is for education and reflection, not therapy or personal advice.",
+    "tags": [
+      "procrastination",
+      "laziness",
+      "motivation",
+      "avoidance",
+      "perfectionism",
+      "putting things off",
+      "productivity",
+      "psychology",
+      "self compassion"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "It is Sunday afternoon, and one email has sat open on your screen since breakfast. Meanwhile, you have wiped the counters and watered a plant that was fine.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting at a desk staring at a laptop screen, chin resting on hand, afternoon light",
+          "expression": "tired",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "plant",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "You are not relaxing. You are not working. You are stuck in the strangest place of all, and the guilt is growing.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "lying on a sofa staring at the ceiling with a phone resting on their chest",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Most of us were taught a simple explanation for this: you are lazy, or you are bad at managing time.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "standing in front of a wall calendar with a heavy, self-critical look",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "But many psychologists see it differently. They describe procrastination less as a time problem, and more as a feelings problem.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "sitting by a window with a mug, a quiet realization on their face",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "The email is not hard to write. What is hard is the feeling it brings: the worry about getting it wrong.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close-up of hands hovering over a laptop keyboard, hesitating",
+          "expression": "anxious",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "A task can trigger boredom, self-doubt, fear of judgment, or a heavy sense of overwhelm. Your brain wants those feelings gone.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "extreme close-up of a furrowed brow lit by the pale glow of a screen",
+          "expression": "anxious",
+          "background": "room",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "So it does the quickest thing available. It steers you toward something easier, and for a moment, you feel relief.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "wiping a kitchen counter in bright light, the open laptop blurred on the table behind",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "That relief is the catch. Your brain notices that avoiding made you feel better, and quietly learns to do it again.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "relaxed on a sofa scrolling a phone, shoulders loosened for a moment",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "It becomes a loop: the task feels bad, you avoid it, you feel relief, and the task waits, bigger than before.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "a wall clock above a desk with a closed laptop as the evening light slowly changes",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Then guilt arrives, adding a second uncomfortable feeling on top of the first. Now the task feels even heavier to touch.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "head in hands at a desk, laptop glowing in front of them",
+          "expression": "sad",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Researchers also describe a pull toward the present: what feels good now often beats what helps later.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a hand reaching for a phone instead of a pen on a desk",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "It can feel as if future you is a stranger who will cope better. Present you just wants to feel okay.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "standing in front of a calendar, looking at dates far ahead, unsure",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "That is why shouting at yourself rarely works. Harsh self-criticism adds more bad feeling, and that is what you are escaping.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "arms crossed, scolding their own reflection in a bedroom mirror",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "None of this makes you broken. It makes you a person with an ordinary, protective brain doing a clumsy job.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa with shoulders dropping, warm light, a quiet self-understanding",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "It also explains why delay often shows up around things that matter. When the stakes feel high, so do the feelings.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "tense person at an office desk staring at an important-looking screen",
+          "expression": "anxious",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Fear of failing, or of not being good enough, can make even a small step feel risky.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a pen hovering over a journal page, hesitating",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "And perfectionism joins in, whispering that if you cannot do it perfectly, you should not begin at all.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "staring at a nearly empty laptop screen with a blinking cursor, tired eyes",
+          "expression": "tired",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "smiling softly at a laptop on a tidy desk in warm lamp light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "So what can help? Try asking a different question. Not, why am I so lazy, but what feeling am I avoiding?",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window holding a mug, thoughtful, soft morning light",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Simply naming it, whether dread, boredom, or doubt, can loosen its hold. You are no longer driven by it blindly.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "writing a single word in a journal at a desk, calm focus",
+          "expression": "peaceful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Next, make the first step ridiculously small. Not write the report, but open the document and write one messy sentence.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close-up of hands typing a single sentence on a laptop",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Many people find that starting is the hardest part, and that the feeling eases once they are in motion.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "leaning into their work, engaged and focused, warm light on their face",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "You can also give yourself permission to do it badly. A rough first draft is far easier to fix than a blank page.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "smiling slightly while typing a rough draft on a laptop at home",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Some people set a timer for five minutes, promising they may stop afterwards. Often they keep going, because starting feels safer.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "a small clock beside an open laptop on a desk in evening light",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "It also helps to change the setting. Put the phone in another room, where distractions have less power.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a phone lying on a sofa in another room while a person works at a table in the background",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "phone",
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "And when you do put something off, try kindness instead of attack. Some research suggests it makes starting next time easier.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "smiling gently at their own reflection in a mirror",
+          "expression": "hopeful",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Talk to yourself the way you would talk to a friend who is struggling with the same task.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two friends at a cafe table, one listening kindly to the other",
+          "expression": "peaceful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "A friend would say: that sounds hard, let us just begin with one small thing. You deserve that voice too.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a friend's encouraging smile across a cafe table",
+          "expression": "happy",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "It can also help to tell someone what you are working on. A little gentle accountability makes the task feel shared.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "talking on the phone with a friend, smiling, an open journal on the table",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "phone",
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "And when you finish, even something small, pause and let yourself feel the relief of having begun.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "leaning back in a chair, exhaling with relief, sunlight across the desk",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "That is how the loop slowly changes direction. The relief now comes from doing, not avoiding.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "walking along a park path with a lighter step in soft afternoon light",
+          "expression": "peaceful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You are not lazy. You are a person who has been protecting yourself from an uncomfortable feeling.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a calm face with closed eyes and relaxed shoulders in soft light",
+          "expression": "peaceful",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "And the way out is not more pressure. It is more understanding, and one small, imperfect step at a time.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a staircase looking ahead with a small hopeful smile",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "The email may never be your favorite thing to write. But it can become something you simply do, without a battle.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "pressing enter on a laptop and smiling quietly, a plant beside it",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "If this resonated with you, leave a comment and tell me what task you keep avoiding. I read every single one.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "typing on a laptop at a desk, smiling, warm evening light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "And stick around: next time we are looking at Why You Feel Like a Fraud Right After You Succeed.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "silhouette of a person at a window at dawn, looking out with quiet hope",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "dramatic close-up portrait of a person on the right side of the frame with a tired, frustrated look, resting their chin on their hand in front of a glowing laptop, left side of the frame left empty and dark",
+      "expression": "tired",
+      "background": "plain",
+      "objects": [
+        "laptop"
+      ]
+    }
+  },
+  "short": {
+    "title": "Why You Clean the Whole House Instead of Starting",
+    "narration": "You scrub the kitchen, reorganize a drawer, and water every plant, all to avoid one phone call. It looks like laziness. But psychologists often explain procrastination as avoiding a feeling, not avoiding the task. The call takes two minutes. What your brain avoids is the awkward worry it brings, and cleaning gives instant relief. Relief teaches your brain to repeat it, and then guilt makes the task feel heavier. Shouting at yourself only adds bad feeling. Kindness works better, because it makes the task less scary. Try asking: what feeling am I avoiding? Then make the first step tiny, like writing just one messy sentence. Starting small often breaks the loop, and your brain learns that beginning hurts less than feared. If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+    "description": "You scrub the entire kitchen to avoid one phone call. This Short explains in under a minute why procrastination is often about avoiding a feeling rather than avoiding the task.\n\nThe full breakdown, including gentle ways to start when you feel stuck, is in the long video on the channel. This video is for education and reflection, not personal advice.",
+    "tags": [
+      "procrastination",
+      "motivation",
+      "avoidance",
+      "laziness",
+      "psychology",
+      "putting things off",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You scrub the kitchen, reorganize a drawer, and water every plant, all to avoid one phone call.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "scrubbing a kitchen counter with determination, avoiding a phone on the side",
+          "expression": "anxious",
+          "background": "home",
+          "objects": [
+            "phone",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "It looks like laziness. But psychologists often explain procrastination as avoiding a feeling, not avoiding the task.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a person looking at a phone, hesitating, thumb frozen",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The call takes two minutes. What your brain avoids is the awkward worry it brings, and cleaning gives instant relief.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "a person relaxing for a moment on a sofa, shoulders dropping",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "Relief teaches your brain to repeat it, and then guilt makes the task feel heavier.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "head resting in hands at a desk in dim light",
+          "expression": "sad",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "Shouting at yourself only adds bad feeling. Kindness works better, because it makes the task less scary.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person smiling gently at themselves in a mirror",
+          "expression": "hopeful",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Try asking: what feeling am I avoiding? Then make the first step tiny, like writing just one messy sentence.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "writing one line in a journal at a desk, calm and focused",
+          "expression": "peaceful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Starting small often breaks the loop, and your brain learns that beginning hurts less than feared.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "smiling with relief after finishing a call, phone beside them in warm light",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "phone",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window at sunrise with a quiet smile",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "vertical portrait of a person sitting on a sofa with a phone in hand and a guilty, tired expression, strong contrast and warm side light",
+      "expression": "tired",
+      "background": "home",
+      "objects": [
+        "sofa",
+        "phone"
+      ]
+    }
+  }
+}

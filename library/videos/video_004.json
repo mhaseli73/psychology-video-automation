@@ -1,0 +1,627 @@
+{
+  "id": "finance_004",
+  "enabled": true,
+  "title": "Why You Feel Like a Fraud Right After You Succeed",
+  "theme": "Everyday Psychology",
+  "topic_angle": "The imposter feeling: why capable people explain away their successes and fear being found out",
+  "style": "story",
+  "thumb_text": "FEELING LIKE A FRAUD",
+  "thumb_highlight": "FRAUD",
+  "long": {
+    "title": "Why You Feel Like a Fraud Right After You Succeed",
+    "narration": "Your manager says the project was a huge success, and the team applauds. For ten seconds you feel proud. Then a quiet voice whispers: they will figure you out soon. You smile and say thank you, but inside you are explaining it away. It was luck. It was timing. Anyone could have done it. If this feeling is familiar, you are far from alone. Many capable people carry it quietly, and almost no one talks about it. It is often called the imposter phenomenon. Psychologists first described it in the 1970s, and it is a common feeling, not a medical diagnosis. At its heart is a mismatch. On the outside, you look capable. On the inside, you feel like you are barely keeping up. One reason is how we explain our own results. When things go well, many of us credit luck, timing, or other people. When things go badly, we credit ourselves. That quietly stacks the evidence against you, one slip at a time. Another piece is how we handle praise. Compliments bounce off, while a single criticism sticks like glue. There is also a strange twist. The more you learn, the more clearly you see what you still do not know. Meanwhile, the people around you look so certain. But you are seeing their outside, and comparing it with your inside. They are probably sitting with doubts of their own, just as quiet as yours. Success can make it worse. Every win raises the bar, and the fear of being found out grows with it. And if you lean toward perfectionism, nothing ever feels quite good enough to count. That voice is not proof you are a fraud. It is more like an old alarm, trying to protect you from rejection. It says: do not relax, someone might notice. So you work harder, which earns more praise, which feeds the fear. That loop is exhausting, and it can steal the joy from achievements you worked for. Here is the gentle truth: feeling like an imposter does not mean you are one. If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people. So how can you loosen the grip? One helpful idea is to separate the feeling from the facts. A feeling is real, but it is not evidence. Facts are things like what you built, finished, and learned. Try keeping a simple record of wins and kind words. Not to boast, but as proof for the days the voice gets loud. When someone praises you, try saying thank you, without a disclaimer. Let it land for a moment first. Notice how you explain your successes. Would you say it was luck if a friend did exactly the same thing? You can also remember that being new at something is not the same as being fake. Everyone starts as a beginner. Learning in public feels uncomfortable, but it is simply what growth looks like from the inside. It also helps to talk about it. Many people are surprised to find that a colleague they admire feels the same way. Sharing the feeling takes away its secrecy, and secrecy is where this voice grows strongest. Try asking yourself what you would say to a friend in your seat. You would probably be generous, and specific. Another idea is to focus on contribution rather than performance. What are you adding, and who are you helping? That shift moves your attention from being judged to being useful, which is a calmer place to stand. Of course, the doubt may not vanish completely. A little self-doubt can even keep us curious and kind. The goal is not to silence it, but to stop letting it make decisions for you. You earned your seat through work, learning, and effort that nobody else could do in exactly your way. The next time success arrives and the whisper follows, you can answer gently: thank you, but I think I belong here. If this resonated with you, leave a comment and tell me about a time you felt like a fraud. I read every single one. And stick around: next time we are looking at Why You Feel Guilty the Moment You Finally Rest.",
+    "description": "Your manager praises your work, you feel proud for ten seconds, and then a quiet voice whispers that they will figure you out soon. This video explores why success so often arrives with a feeling of being a fraud, even for people who are clearly capable.\n\nWe look at the imposter phenomenon, a common feeling that psychologists first described in the 1970s, and at the habits of mind that feed it: crediting luck for wins, brushing off praise, and comparing your inside with everyone else's outside. You will see why it is a feeling, not a diagnosis, and why a good performance does not always quiet it.\n\nYou will also find gentle, practical perspectives for living with the doubt: separating feelings from facts, keeping a record of what you have done, accepting praise, and talking about it honestly. This video is for education and reflection, not therapy or personal advice.",
+    "tags": [
+      "imposter",
+      "selfdoubt",
+      "confidence",
+      "imposter syndrome",
+      "success",
+      "innercritic",
+      "fear of failure",
+      "self worth",
+      "psychology",
+      "work anxiety"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Your manager says the project was a huge success, and the team applauds. For ten seconds you feel proud. Then a quiet voice whispers: they will figure you out soon.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "seated in an office meeting while colleagues applaud in the blurred background, smiling but with uncertain eyes",
+          "expression": "worried",
+          "background": "office",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "You smile and say thank you, but inside you are explaining it away. It was luck. It was timing. Anyone could have done it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "extreme close-up of a polite smile with uneasy eyes",
+          "expression": "anxious",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If this feeling is familiar, you are far from alone. Many capable people carry it quietly, and almost no one talks about it.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting alone on a step in an office stairwell, quiet and withdrawn",
+          "expression": "sad",
+          "background": "office",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "It is often called the imposter phenomenon. Psychologists first described it in the 1970s, and it is a common feeling, not a medical diagnosis.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person at a desk in an empty office after hours, looking at a laptop",
+          "expression": "thoughtful",
+          "background": "office",
+          "objects": [
+            "laptop",
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "At its heart is a mismatch. On the outside, you look capable. On the inside, you feel like you are barely keeping up.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "adjusting a collar in front of a mirror, composed outside and unsure inside",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "One reason is how we explain our own results. When things go well, many of us credit luck, timing, or other people.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "looking at finished work in a journal on a desk and shrugging it off",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "journal",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "When things go badly, we credit ourselves. That quietly stacks the evidence against you, one slip at a time.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a hand crossing out a line in a journal",
+          "expression": "sad",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Another piece is how we handle praise. Compliments bounce off, while a single criticism sticks like glue.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "reading a kind message on a phone and pushing it aside at a desk",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "There is also a strange twist. The more you learn, the more clearly you see what you still do not know.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "standing in front of a tall wall of books, looking small",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Meanwhile, the people around you look so certain. But you are seeing their outside, and comparing it with your inside.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "over-the-shoulder view of confident colleagues chatting in a bright office",
+          "expression": "neutral",
+          "background": "office",
+          "objects": []
+        }
+      },
+      {
+        "narration": "They are probably sitting with doubts of their own, just as quiet as yours.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two colleagues at a cafe table, one looking uncertain behind a confident smile",
+          "expression": "thoughtful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Success can make it worse. Every win raises the bar, and the fear of being found out grows with it.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "climbing an office staircase, looking up at the many steps still ahead",
+          "expression": "anxious",
+          "background": "office",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "And if you lean toward perfectionism, nothing ever feels quite good enough to count.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "close-up of someone biting their lip while re-checking finished work on a laptop",
+          "expression": "anxious",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "That voice is not proof you are a fraud. It is more like an old alarm, trying to protect you from rejection.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "standing at a window at night, their own faint reflection in the glass, thoughtful",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "It says: do not relax, someone might notice. So you work harder, which earns more praise, which feeds the fear.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "working late at a desk with a clock showing a late hour, tired",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "laptop",
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "That loop is exhausting, and it can steal the joy from achievements you worked for.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close-up of tired eyes as they rub their face",
+          "expression": "tired",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Here is the gentle truth: feeling like an imposter does not mean you are one.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa taking a slow breath with a hand on their chest",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "smiling softly at a laptop on a tidy desk in warm lamp light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "So how can you loosen the grip? One helpful idea is to separate the feeling from the facts.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "writing in a journal at a desk, making two separate lists",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "A feeling is real, but it is not evidence. Facts are things like what you built, finished, and learned.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "hands closing a notebook with a quiet, satisfied look after listing achievements",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Try keeping a simple record of wins and kind words. Not to boast, but as proof for the days the voice gets loud.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "smiling while reading a warm message on a phone at home",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "When someone praises you, try saying thank you, without a disclaimer. Let it land for a moment first.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "shaking hands with a colleague after praise, smiling genuinely",
+          "expression": "happy",
+          "background": "office",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Notice how you explain your successes. Would you say it was luck if a friend did exactly the same thing?",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "over-the-shoulder view of a person at a laptop pausing to think",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "You can also remember that being new at something is not the same as being fake. Everyone starts as a beginner.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person in their first weeks at a new job, curious, notebook open at a desk",
+          "expression": "hopeful",
+          "background": "office",
+          "objects": [
+            "journal",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Learning in public feels uncomfortable, but it is simply what growth looks like from the inside.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "studying a book with a pen in hand, focused",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "It also helps to talk about it. Many people are surprised to find that a colleague they admire feels the same way.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "two colleagues sharing a quiet, honest conversation over coffee",
+          "expression": "relieved",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Sharing the feeling takes away its secrecy, and secrecy is where this voice grows strongest.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "two colleagues walking out of an office building together, laughing softly",
+          "expression": "happy",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Try asking yourself what you would say to a friend in your seat. You would probably be generous, and specific.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "looking at themselves in a mirror with a gentle expression",
+          "expression": "hopeful",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Another idea is to focus on contribution rather than performance. What are you adding, and who are you helping?",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "helping a colleague at a desk, pointing at a laptop together",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "That shift moves your attention from being judged to being useful, which is a calmer place to stand.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "looking out of an office window at the city, calm",
+          "expression": "peaceful",
+          "background": "office",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Of course, the doubt may not vanish completely. A little self-doubt can even keep us curious and kind.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a person smiling softly, warm eyes",
+          "expression": "peaceful",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The goal is not to silence it, but to stop letting it make decisions for you.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "walking in a park taking a deep breath, shoulders relaxed",
+          "expression": "peaceful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You earned your seat through work, learning, and effort that nobody else could do in exactly your way.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "stepping confidently through the door of an office",
+          "expression": "hopeful",
+          "background": "office",
+          "objects": [
+            "door"
+          ]
+        }
+      },
+      {
+        "narration": "The next time success arrives and the whisper follows, you can answer gently: thank you, but I think I belong here.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "standing at a home window at sunset with a soft, quietly confident smile",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If this resonated with you, leave a comment and tell me about a time you felt like a fraud. I read every single one.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "typing on a laptop at a desk, smiling, warm evening light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "And stick around: next time we are looking at Why You Feel Guilty the Moment You Finally Rest.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "silhouette of a person at a window at dawn, looking out with quiet hope",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "dramatic close-up portrait of a person on the right side of the frame in a smart jacket, forcing a smile while their eyes look uncertain, left side of the frame left empty and dark",
+      "expression": "anxious",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "The Voice That Says You Don't Belong Here",
+    "narration": "You are invited to an important meeting, and think: they must have invited the wrong person. Everyone else looks so sure. You feel one question away from being found out. Psychologists call this the imposter phenomenon. It is a common feeling, not a diagnosis. When things go well, we credit luck. When things go badly, we credit ourselves. The more you learn, the more you notice what you do not know, while others only show confidence. Try this: write down one fact you have actually done, and keep it where you can see it. A feeling is real, but it is not evidence. Being new is not the same as being fake. If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+    "description": "You are invited to an important meeting and instantly think they picked the wrong person. This Short explains in under a minute why capable people so often feel like they are about to be found out.\n\nThe full breakdown of the imposter feeling, and gentle ways to live with it, is in the long video on the channel. This video is for education and reflection, not personal advice.",
+    "tags": [
+      "imposter",
+      "selfdoubt",
+      "confidence",
+      "imposter syndrome",
+      "innercritic",
+      "psychology",
+      "work anxiety",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You are invited to an important meeting, and think: they must have invited the wrong person.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "standing nervously at an office door before entering",
+          "expression": "anxious",
+          "background": "office",
+          "objects": [
+            "door"
+          ]
+        }
+      },
+      {
+        "narration": "Everyone else looks so sure. You feel one question away from being found out.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "over-the-shoulder view of confident colleagues around a meeting table",
+          "expression": "worried",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists call this the imposter phenomenon. It is a common feeling, not a diagnosis.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a person's thoughtful face in soft office light",
+          "expression": "thoughtful",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "When things go well, we credit luck. When things go badly, we credit ourselves.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person at a desk staring at a finished piece of work, shrugging it off",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "journal",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "The more you learn, the more you notice what you do not know, while others only show confidence.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "standing in front of a tall wall of books, looking small",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Try this: write down one fact you have actually done, and keep it where you can see it.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "writing one line in a journal at a desk, calm and focused",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "A feeling is real, but it is not evidence. Being new is not the same as being fake.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "smiling softly at their own reflection in a mirror",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window at sunrise with a quiet smile",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "vertical portrait of a person in a smart jacket looking uncertain at their own reflection in a mirror, dramatic lighting and strong contrast",
+      "expression": "anxious",
+      "background": "bedroom",
+      "objects": [
+        "mirror"
+      ]
+    }
+  }
+}

@@ -1,0 +1,640 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Why Everyone Else Seems to Be Doing Better Than You",
+  "theme": "Everyday Psychology",
+  "topic_angle": "Social comparison and the highlight-reel effect: why scrolling makes your own life feel smaller than it is",
+  "style": "problem_solution",
+  "thumb_text": "THEIR HIGHLIGHT REEL",
+  "thumb_highlight": "HIGHLIGHT",
+  "long": {
+    "title": "Why Everyone Else Seems to Be Doing Better Than You",
+    "narration": "It is a quiet Tuesday evening, and you open your phone for just a minute. Ten minutes later, your own life feels strangely small. You have seen a friend's promotion, an old classmate's wedding, and a stranger's perfect morning, all before your tea went cold. Nobody did anything to you. Yet something sank, and a familiar thought arrived: everyone else is doing better than me. If that sounds familiar, you are in good company. Psychologists have studied this feeling for decades and call it social comparison. The idea is simple. We have no ruler for our own lives, so we measure them against the people around us. For most of history, those people were a small village: neighbors and family whose struggles you could actually see. Now your brain compares you with thousands of people at once, and nearly all of them show only their best moments. Think about what gets posted: the holiday, the celebration, the new home. Rarely the argument in the car on the way. This is like comparing your behind-the-scenes with everyone else's highlight reel. Your mind knows it is unfair, but the feeling arrives. We also tend to compare upward, looking at people who seem ahead far more than at people who are behind. And feeds often reward whatever grabs attention, so success and perfection travel further than ordinary, honest days. So you are not weak for feeling this. You are a social creature, built to notice where you stand. But a snapshot is never a life. Behind every smiling photo is a person with bills, doubts, and plans that went wrong. That friend with the big promotion may be sleeping badly under new pressure. You simply cannot see it. What you see of others is a tiny edited window. What you know of yourself is the whole house, messy rooms included. That is why the comparison is rigged from the start: you judge your whole story against someone else's cover. Comparison can still teach something. Sometimes envy points to a quiet wish, something you would like more of. If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people. Some gentle ways to loosen the grip: first, notice how you feel after scrolling. Inspired, or smaller and restless? Your mood is information, and you are allowed to act on it. Some people quietly mute accounts that leave them feeling worse, and keep the ones that leave them feeling warm. Others keep the phone out of the bedroom, so the first and last minutes of the day belong to them. Another shift is to compare yourself with your past self. Where were you a year ago? What have you learned since? Progress rarely feels dramatic from the inside. Looking back is like standing on a hill and noticing how far you climbed. You can also turn envy into curiosity. Ask what exactly you admire, and whether one small step toward it belongs to you. Share the real version of your life, too. Honest conversations remind both of you that nobody floats through effortlessly. When one friend says, I had a hard week, it gives everyone else permission to put down the performance. Remember, too, that other people are scrolling and comparing, and some of them are looking at you and feeling behind. Your quiet, ordinary progress might be someone else's highlight reel. You are always both the viewer and the view. Gratitude does not need to be forced. It can be as small as noticing one thing that is simply yours. A warm kitchen, a friend who texts back, a quiet walk. These moments never trend, yet they make a good life. Your worth was never designed to be ranked. It does not rise or fall with the lives that pass across your screen. You are allowed to move at your own pace, on your own road, with your own idea of enough. The next time a stranger's perfect day makes yours feel small, remember: it is only one frame of a much longer film. If this resonated with you, leave a comment and tell me what you wish people showed more honestly online. I read every single one. And stick around: next time we are looking at You Are Not Lazy: The Real Reason You Keep Putting Things Off.",
+    "description": "You open your phone for one minute, and ten minutes later your own life feels strangely small. This video explores why scrolling through other people's best moments can leave you feeling behind, even when nothing is actually wrong.\n\nWe look at social comparison, an idea psychologists have studied for decades, and at the gap between your behind-the-scenes and everyone else's highlight reel. You will see why comparison feels so automatic, why it is rigged from the start, and why a single photo can never show a whole life.\n\nYou will also find gentle, practical perspectives for loosening the grip of comparison: noticing how you feel after scrolling, comparing yourself with your past self, and turning envy into curiosity. This video is for education and reflection, not therapy or personal advice.",
+    "tags": [
+      "socialcomparison",
+      "socialmedia",
+      "comparison",
+      "highlight reel",
+      "envy",
+      "feeling behind",
+      "self worth",
+      "psychology",
+      "mental health"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "It is a quiet Tuesday evening, and you open your phone for just a minute. Ten minutes later, your own life feels strangely small.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa in the evening, face lit by the blue glow of a phone, scrolling",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "You have seen a friend's promotion, an old classmate's wedding, and a stranger's perfect morning, all before your tea went cold.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a thumb scrolling a phone beside a forgotten cup of tea",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "phone",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Nobody did anything to you. Yet something sank, and a familiar thought arrived: everyone else is doing better than me.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "a person sitting very still, staring at a dark window reflection, eyes heavy",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If that sounds familiar, you are in good company. Psychologists have studied this feeling for decades and call it social comparison.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person walking alone through a busy street in the evening, among strangers",
+          "expression": "thoughtful",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The idea is simple. We have no ruler for our own lives, so we measure them against the people around us.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "over-the-shoulder view of a person looking at a mirror, studying their own reflection",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "For most of history, those people were a small village: neighbors and family whose struggles you could actually see.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "a person leaning on a door frame of a cozy home, looking out toward a quiet village road",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "door"
+          ]
+        }
+      },
+      {
+        "narration": "Now your brain compares you with thousands of people at once, and nearly all of them show only their best moments.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a person on a bed at night scrolling a phone, face lit by the screen",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "bed",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Think about what gets posted: the holiday, the celebration, the new home. Rarely the argument in the car on the way.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "two people in a parked car smiling for a photo, tension still visible in their eyes",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "This is like comparing your behind-the-scenes with everyone else's highlight reel. Your mind knows it is unfair, but the feeling arrives.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person sitting in a quiet, slightly messy room with ordinary clutter around them, looking tired",
+          "expression": "tired",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "We also tend to compare upward, looking at people who seem ahead far more than at people who are behind.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "a person standing at the bottom of a staircase looking up",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "And feeds often reward whatever grabs attention, so success and perfection travel further than ordinary, honest days.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a phone screen glowing in a dark room held in one hand",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "So you are not weak for feeling this. You are a social creature, built to notice where you stand.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a person sitting on a park bench, looking at others in the distance, thoughtful",
+          "expression": "thoughtful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "But a snapshot is never a life. Behind every smiling photo is a person with bills, doubts, and plans that went wrong.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a smiling person alone in an empty kitchen, smile fading as the camera moves away",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "That friend with the big promotion may be sleeping badly under new pressure. You simply cannot see it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a tired person at an office desk late in the evening, laptop glowing, rubbing their eyes",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "What you see of others is a tiny edited window. What you know of yourself is the whole house, messy rooms included.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "a person standing in front of a window looking in from outside at a warm living room",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "That is why the comparison is rigged from the start: you judge your whole story against someone else's cover.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "a stack of books on a table, one glossy book on top, plain ones below",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Comparison can still teach something. Sometimes envy points to a quiet wish, something you would like more of.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "a person sitting at a desk looking at a calendar, thoughtful and curious",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these gentle reminders with more people.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "smiling softly at a laptop on a tidy desk in warm lamp light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Some gentle ways to loosen the grip: first, notice how you feel after scrolling. Inspired, or smaller and restless?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "a person lowering their phone and taking a breath, looking out of a window",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "phone",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Your mood is information, and you are allowed to act on it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a person's calm face in soft window light, eyes open and clear",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Some people quietly mute accounts that leave them feeling worse, and keep the ones that leave them feeling warm.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "over-the-shoulder view of a person tidying their phone, sitting at a cafe table",
+          "expression": "neutral",
+          "background": "cafe",
+          "objects": [
+            "phone",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Others keep the phone out of the bedroom, so the first and last minutes of the day belong to them.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "a phone resting on a dresser across the room while a person sleeps peacefully in bed",
+          "expression": "peaceful",
+          "background": "bedroom",
+          "objects": [
+            "bed",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Another shift is to compare yourself with your past self. Where were you a year ago? What have you learned since?",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "a person looking through an open journal at a desk, soft morning light",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Progress rarely feels dramatic from the inside. Looking back is like standing on a hill and noticing how far you climbed.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a person standing on a grassy hilltop at golden hour, looking back at the path",
+          "expression": "hopeful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You can also turn envy into curiosity. Ask what exactly you admire, and whether one small step toward it belongs to you.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "a person writing in a journal with a cup of tea, focused and calm",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "journal",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Share the real version of your life, too. Honest conversations remind both of you that nobody floats through effortlessly.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two friends talking sincerely over coffee at a cafe table",
+          "expression": "peaceful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "When one friend says, I had a hard week, it gives everyone else permission to put down the performance.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a friend gently touching another's shoulder on a sofa",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "Remember, too, that other people are scrolling and comparing, and some of them are looking at you and feeling behind.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "a person at a cafe window looking at their phone, a stranger in the background doing the same",
+          "expression": "thoughtful",
+          "background": "cafe",
+          "objects": [
+            "phone",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Your quiet, ordinary progress might be someone else's highlight reel. You are always both the viewer and the view.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a person at a desk looking at their own reflection in a laptop screen",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Gratitude does not need to be forced. It can be as small as noticing one thing that is simply yours.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "a person holding a warm mug by a window at morning, quietly content",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "tea",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "A warm kitchen, a friend who texts back, a quiet walk. These moments never trend, yet they make a good life.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "walking alone on a quiet tree-lined park path, relaxed, soft light",
+          "expression": "peaceful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Your worth was never designed to be ranked. It does not rise or fall with the lives that pass across your screen.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "a person standing calmly with closed eyes, face turned up toward soft sunlight at a window",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "You are allowed to move at your own pace, on your own road, with your own idea of enough.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "a person walking along an empty road in a park at sunrise, unhurried",
+          "expression": "hopeful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The next time a stranger's perfect day makes yours feel small, remember: it is only one frame of a much longer film.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "a person smiling gently while putting their phone down on a desk, relieved",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "If this resonated with you, leave a comment and tell me what you wish people showed more honestly online. I read every single one.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "typing on a laptop at a desk, smiling, warm evening light",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "And stick around: next time we are looking at You Are Not Lazy: The Real Reason You Keep Putting Things Off.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "silhouette of a person at a window at dusk, looking out with quiet hope",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "close-up portrait of a person on the right side of the frame lit by the cold glow of a phone screen, looking dejected, left side of the frame left empty and dark",
+      "expression": "sad",
+      "background": "plain",
+      "objects": [
+        "phone"
+      ]
+    }
+  },
+  "short": {
+    "title": "Why Their Life Looks Better Than Yours Online",
+    "narration": "You see a friend's perfect holiday photo, and suddenly your own week feels tiny. Nothing happened, but you feel behind. Here is what your mind misses: you are comparing your behind-the-scenes with their highlight reel. Nobody posts the argument in the car on the way to the beautiful brunch. Psychologists call this social comparison. We judge ourselves against others, and online we see only their best moments. We also tend to compare upward, noticing people who seem ahead far more than those who are not. So the next time you feel behind, ask what you are really comparing. One edited frame, against your whole life. Then compare yourself with you, a year ago. That is the only race that matters. If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+    "description": "A friend's holiday photo, and suddenly your own week feels tiny. This Short explains in under a minute why comparing yourself with other people's posts is rigged from the start.\n\nThe full breakdown of social comparison, and gentle ways to loosen its grip, is in the long video on the channel. This video is for education and reflection, not personal advice.",
+    "tags": [
+      "socialcomparison",
+      "socialmedia",
+      "comparison",
+      "highlight reel",
+      "envy",
+      "psychology",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You see a friend's perfect holiday photo, and suddenly your own week feels tiny. Nothing happened, but you feel behind.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "lying on a sofa in the evening, face lit by a phone, looking deflated",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Here is what your mind misses: you are comparing your behind-the-scenes with their highlight reel.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "a person in a messy room with ordinary clutter, looking tired",
+          "expression": "tired",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Nobody posts the argument in the car on the way to the beautiful brunch.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "two people in a parked car looking away from each other, tense",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists call this social comparison. We judge ourselves against others, and online we see only their best moments.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close-up of a phone screen showing a glossy cafe table, held in a dim room",
+          "expression": "neutral",
+          "background": "cafe",
+          "objects": [
+            "phone",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "We also tend to compare upward, noticing people who seem ahead far more than those who are not.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "a person looking up a staircase",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "stairs"
+          ]
+        }
+      },
+      {
+        "narration": "So the next time you feel behind, ask what you are really comparing. One edited frame, against your whole life.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "a person pausing mid-scroll, thoughtful, soft window light",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "phone",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Then compare yourself with you, a year ago. That is the only race that matters.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "a person walking on a quiet park path, relaxed and smiling slightly",
+          "expression": "hopeful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If you want to understand why your brain does this, the full video is on my channel. Follow for more gentle psychology.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "smiling softly at a window with sunlight on their face",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "vertical close-up of a person lit by a phone screen, a sad expression, deep shadows and strong contrast",
+      "expression": "sad",
+      "background": "plain",
+      "objects": [
+        "phone"
+      ]
+    }
+  }
+}
