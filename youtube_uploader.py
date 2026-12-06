@@ -25,7 +25,7 @@ def make_title(title, is_short):
     title = re.sub(r"#shorts", "", clean_text(title), flags=re.I)
     title = re.sub(r"\s+", " ", title).strip()
     suffix = " #Shorts" if is_short else ""
-    limit = 100 - len(suffix)  # the old code added '#Shorts' AFTER cutting to 100 -> 108 chars -> API error
+    limit = 100 - len(suffix)
     if len(title) > limit:
         title = title[:limit].rsplit(" ", 1)[0]
     return title + suffix
@@ -128,7 +128,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
                 media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg"),
             ).execute()
             print("Thumbnail set successfully!")
-        except Exception as error:  # noqa: BLE001
+        except Exception as error:
             print(f"Warning: failed to upload thumbnail: {error}")
 
     return video_id
@@ -164,14 +164,19 @@ def main():
         if not hashtags:
             hashtags = "#psychology #mindset #mentalhealth"
             
-        # 2. Put HASHTAGS at the TOP so YouTube doesn't slice them
+        # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
+        ai_desc = script.get("description") or f"In this video, we explore {angle}."
+        if len(ai_desc) > 4000:
+            ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
+
+        # 3. Put HASHTAGS at the TOP, safe description in middle, DISCLAIMER at bottom
         description = (
             f"{hashtags}\n\n"
-            + (script.get("description") or f"In this video, we explore {angle}.")
+            + ai_desc
             + f"\n\n{DISCLAIMER}"
         )
         
-        # 3. Combine AI tags with Psychology base tags for backend SEO
+        # 4. Combine AI tags with Psychology base tags for backend SEO
         tags = ai_tags + ["psychology", "mindset", "self improvement", "mental health"]
         
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
@@ -190,16 +195,21 @@ def main():
         if not hashtags:
             hashtags = "#shorts #psychology"
             
-        # 2. Put HASHTAGS at the TOP
+        # 2. Get AI description and CUT IT at 4000 chars
+        ai_desc = script.get("description") or f"A quick lesson on {topic}. {angle}"
+        if len(ai_desc) > 4000:
+            ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
+
+        # 3. Put HASHTAGS at the TOP, safe description in middle
         description = (
             f"#shorts {hashtags}\n\n"
-            + (script.get("description") or f"A quick lesson on {topic}. {angle}")
+            + ai_desc
         )
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
         description += f"\n\n{DISCLAIMER}"
         
-        # 3. Combine AI tags with Psychology base tags
+        # 4. Combine AI tags with Psychology base tags
         tags = ai_tags + ["shorts", "psychology", "mindset"]
         
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
