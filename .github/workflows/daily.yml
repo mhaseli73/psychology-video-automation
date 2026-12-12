@@ -2,8 +2,6 @@ name: Psychology Video Pipeline
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 15 * * *" # 15:17 UTC every day
 
 permissions:
   contents: write
