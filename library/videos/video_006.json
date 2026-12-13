@@ -1,0 +1,593 @@
+{
+  "id": "finance_006",
+  "enabled": true,
+  "title": "Why \"Good Enough\" Never Feels Good Enough",
+  "theme": "Everyday Psychology",
+  "topic_angle": "Perfectionism as moving goalposts: why a good result still feels like not enough, and how worth tied to results keeps the bar rising",
+  "style": "problem_solution",
+  "thumb_text": "NEVER ENOUGH",
+  "thumb_highlight": "ENOUGH",
+  "long": {
+    "title": "Why \"Good Enough\" Never Feels Good Enough",
+    "narration": "It is Thursday evening, and you have just finished the report. Your manager says it looks great, but you are already rereading page three. There is one sentence you wish you had written differently. All the praise fades away, and that single line is all you can see. Maybe you know this feeling. The work is done, the compliment is real, and still something inside whispers that it should have been better. Many people experience this, and it does not mean you are ungrateful. Psychologists often call this pattern perfectionism. But perfectionism sounds like a love of excellence, a gift, something you would proudly mention in a job interview. In reality, it often feels less like love and more like a quiet judge sitting in the corner of the room. Think about the last time you did something well. Maybe you cooked a dinner, gave a talk, or tidied the whole house. A perfectionist mind does not measure how far you have come. It measures how far you still are from perfect. And perfect is a strange finish line, because it moves. Psychologists describe this as moving the goalposts, and it happens quietly. Imagine you set a goal to run one kilometre without stopping. You do it. For a second, you feel proud. Then a voice says, that was only one kilometre. Real runners go five. So the goal moves, and the pride never arrives. This pattern is called all-or-nothing thinking. In this way of seeing, a result is either perfect or a failure. There is no middle shelf. A ninety percent result gets filed in the same drawer as a complete disaster. So why does the mind do this? Often, it is trying to protect you. If your work is flawless, nobody can criticise it. Many people learned early that praise came with results, good grades, tidy rooms, no mistakes. Slowly, being good became the same as doing well. When your worth is tied to your results, every task becomes a small test of who you are. No wonder it feels heavy. If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these ideas with more people. Now, the cost. Perfectionism often looks like effort, but it can quietly drain you. You work longer and enjoy it less. You send the message, then check it six times. You finish the project, then wait for someone to find the mistake. Notice that none of this is about quality. A tiny flaw that nobody else would see can still fill your whole evening. Here is the gentle truth. Wanting to do well is healthy. The trouble starts when anything less than flawless feels unsafe. So what can help? Not forcing yourself to stop caring. Small, practical shifts usually work better. First, decide what done looks like before you begin. For example: three clear points, one page, thirty minutes. Then stop when you reach it. Without a finish line you choose in advance, your mind will invent a new one every time you get close. Second, try a ninety percent version on purpose. Send the email with one small imperfection. Leave the bed a little unmade. This is practice, like training a muscle. You teach your mind that the world does not end when something is merely good. Third, learn to notice the flaw-hunting voice. When it starts, you can quietly say, there is my inner judge again. Naming it can make it feel less like the truth and more like a habit your mind learned long ago. Fourth, ask what a kind friend would say about your work. Not a harsh critic, not a flatterer, just someone fair. A fair friend would probably say, you did a lot, and it is good. Try borrowing that sentence for yourself tonight. Go back to that Thursday evening. The report is finished. One sentence could be better, and that is true of every report. You close the laptop. The sentence stays imperfect, and the world stays exactly as it was. Maybe there is even room to feel proud. If this resonated with you, please leave a comment and tell me where perfectionism shows up in your own life. I read every one. And stay close, because next time we are looking at Why You Remember One Bad Moment and Forget the Good Day.",
+    "description": "You finish the work. Someone says it looks great. And your mind jumps straight to the one small flaw nobody else noticed. If that sounds familiar, this video is for you.\n\nIn this calm, friendly deep-dive, we look at why \"good enough\" so often feels like failure. We explore the idea of moving goalposts, where every success quietly becomes the new normal, and all-or-nothing thinking, where anything less than perfect gets filed under disaster. We also look at a gentle idea many psychologists describe: perfectionism is often less about quality and more about a wish to feel safe from criticism, especially when our sense of worth is tied to results.\n\nYou will also find four small, practical ideas you can try in ordinary life: deciding what \"done\" looks like before you start, practising a ninety percent version on purpose, noticing the flaw-hunting voice, and asking what a kind, fair friend would say about your work. This video is made for education and reflection. It does not give personal advice. It simply explains why our minds do this and offers a softer way to see it. If it helped, share it with someone who is always their own toughest judge, and tell me in the comments where perfectionism shows up in your life.",
+    "tags": [
+      "perfectionism",
+      "good enough",
+      "all or nothing thinking",
+      "moving the goalposts",
+      "inner critic",
+      "self criticism",
+      "everyday psychology",
+      "self improvement"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "It is Thursday evening, and you have just finished the report. Your manager says it looks great, but you are already rereading page three.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting at a desk late in the evening staring at a laptop screen, warm lamp light",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "There is one sentence you wish you had written differently. All the praise fades away, and that single line is all you can see.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of a hand resting on a laptop trackpad, screen glow on the face",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Maybe you know this feeling. The work is done, the compliment is real, and still something inside whispers that it should have been better.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "sitting alone by a window at dusk looking thoughtful",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Many people experience this, and it does not mean you are ungrateful. Psychologists often call this pattern perfectionism.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "walking alone in a park in soft evening light, shot from behind",
+          "expression": "neutral",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "But perfectionism sounds like a love of excellence, a gift, something you would proudly mention in a job interview.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "smiling professional at a cafe table with a coffee, over the shoulder shot",
+          "expression": "happy",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "In reality, it often feels less like love and more like a quiet judge sitting in the corner of the room.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "silhouette of a person sitting on a sofa in a dim room, a chair empty in the corner",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "sofa",
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Think about the last time you did something well. Maybe you cooked a dinner, gave a talk, or tidied the whole house.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person looking at a clean, tidy living room with hands on hips, bright daylight",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "A perfectionist mind does not measure how far you have come. It measures how far you still are from perfect.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of a face looking at a mirror with a critical look, soft light",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "And perfect is a strange finish line, because it moves. Psychologists describe this as moving the goalposts, and it happens quietly.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a person standing on a long empty street, path stretching far ahead",
+          "expression": "thoughtful",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Imagine you set a goal to run one kilometre without stopping. You do it. For a second, you feel proud.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person walking alone in a park catching their breath, hands on hips, golden light",
+          "expression": "relieved",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Then a voice says, that was only one kilometre. Real runners go five. So the goal moves, and the pride never arrives.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "close up of a face looking down with a frown, park background blurred",
+          "expression": "sad",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "This pattern is called all-or-nothing thinking. In this way of seeing, a result is either perfect or a failure.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person holding a journal and looking at a page with a pencil, moody shadows",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "There is no middle shelf. A ninety percent result gets filed in the same drawer as a complete disaster.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands closing a drawer, soft window light",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "So why does the mind do this? Often, it is trying to protect you. If your work is flawless, nobody can criticise it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person sitting on a sofa hugging a cushion, looking thoughtful, soft lamp light",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "Many people learned early that praise came with results, good grades, tidy rooms, no mistakes. Slowly, being good became the same as doing well.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "child-sized school desk replaced by an adult sitting at a wooden desk with a book, warm nostalgic light",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "When your worth is tied to your results, every task becomes a small test of who you are. No wonder it feels heavy.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person standing at a window with arms crossed, silhouette against pale light",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind a little better, consider liking this video and subscribing. It helps me share these ideas with more people.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "calm hands holding a cup of tea on a sofa, cosy evening light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "tea",
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "Now, the cost. Perfectionism often looks like effort, but it can quietly drain you. You work longer and enjoy it less.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person rubbing their eyes at a desk with a clock on the wall, late at night",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "clock",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "You send the message, then check it six times. You finish the project, then wait for someone to find the mistake.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of a face lit by a phone screen in the dark, reading anxiously",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Notice that none of this is about quality. A tiny flaw that nobody else would see can still fill your whole evening.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person sitting on the edge of a bed looking at the floor, dim light",
+          "expression": "sad",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Here is the gentle truth. Wanting to do well is healthy. The trouble starts when anything less than flawless feels unsafe.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person taking a slow breath by an open window, soft morning light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "So what can help? Not forcing yourself to stop caring. Small, practical shifts usually work better.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "hand opening a journal on a wooden table beside a coffee, morning light",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "journal",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "First, decide what done looks like before you begin. For example: three clear points, one page, thirty minutes. Then stop when you reach it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of a hand writing a short list in a journal, pen on paper",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Without a finish line you choose in advance, your mind will invent a new one every time you get close.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a person sitting at a desk by a window, finished tidy desk, still looking tense",
+          "expression": "tired",
+          "background": "office",
+          "objects": [
+            "window",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Second, try a ninety percent version on purpose. Send the email with one small imperfection. Leave the bed a little unmade.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "person walking away from an unmade bed, relaxed, morning light, over the shoulder shot",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "This is practice, like training a muscle. You teach your mind that the world does not end when something is merely good.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person smiling gently while pouring coffee in a bright kitchen",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Third, learn to notice the flaw-hunting voice. When it starts, you can quietly say, there is my inner judge again.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person standing in front of a mirror, calm face, soft light",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Naming it can make it feel less like the truth and more like a habit your mind learned long ago.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of a calm face with eyes closed, gentle window light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Fourth, ask what a kind friend would say about your work. Not a harsh critic, not a flatterer, just someone fair.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two friends sitting at a cafe table talking warmly, one listening, soft background",
+          "expression": "happy",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "A fair friend would probably say, you did a lot, and it is good. Try borrowing that sentence for yourself tonight.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person writing a short note and smiling slightly, journal on a table",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Go back to that Thursday evening. The report is finished. One sentence could be better, and that is true of every report.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "laptop screen showing a finished page, shot from over the shoulder, warm light",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "You close the laptop. The sentence stays imperfect, and the world stays exactly as it was. Maybe there is even room to feel proud.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person closing a laptop and standing up with a small smile, evening window light",
+          "expression": "relieved",
+          "background": "office",
+          "objects": [
+            "laptop",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If this resonated with you, please leave a comment and tell me where perfectionism shows up in your own life. I read every one.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "person walking calmly down a quiet street at sunset, wide shot",
+          "expression": "hopeful",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "And stay close, because next time we are looking at Why You Remember One Bad Moment and Forget the Good Day.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of a person smiling gently towards a window, golden light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "person on the RIGHT side of the frame, close up portrait, staring at a finished page with a tense, unsatisfied look, dramatic side lighting, left side of frame dark and empty",
+      "expression": "worried",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Why You Keep Straightening the Same Picture Frame",
+    "narration": "You hang a picture and step back. It looks lovely, until you notice one tiny tilt. You fix it. Now the left side is off. You fix that, and the right side moves again. Twenty minutes later, you are still standing there, even though the picture was fine from the very beginning. Psychologists often explain this as perfectionism: the finish line moves every time you get close to it. Often, the mind believes flawless work keeps you safe from criticism, so one tiny flaw can feel like danger. Try a gentler rule: decide what done looks like before you start, then stop when you reach it. Then ask what a kind friend would say. Probably, it looks good, and you did enough. Borrow that sentence. The full deep-dive on why this happens is on my channel. Follow for more gentle psychology lessons.",
+    "description": "You hang a picture, step back, and notice a tiny tilt. You fix it, and now something else looks off. Twenty minutes later, you are still standing there.\n\nThis short video uses one everyday moment to explain a common pattern: the finish line keeps moving every time you get close. Psychologists often describe this as perfectionism, and it can have more to do with wanting to feel safe from criticism than with wanting better work.\n\nYou will hear two gentle ideas to try: decide what \"done\" looks like before you start, and ask what a kind friend would say about your work. If you want the full explanation, the long video on this channel goes much deeper into why good enough rarely feels good enough, and what you can do in small, realistic steps. This video is for education and reflection only, and it does not give personal advice. Share it with someone who is always rearranging the picture frame, and follow for more calm everyday psychology.",
+    "tags": [
+      "perfectionism",
+      "good enough",
+      "inner critic",
+      "psychology facts",
+      "self improvement",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You hang a picture and step back. It looks lovely, until you notice one tiny tilt.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person standing in a hallway looking at a picture frame on the wall, wide shot",
+          "expression": "neutral",
+          "background": "home",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You fix it. Now the left side is off. You fix that, and the right side moves again.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands adjusting a frame on a wall",
+          "expression": "worried",
+          "background": "home",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Twenty minutes later, you are still standing there, even though the picture was fine from the very beginning.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "person standing with arms crossed in front of a wall, shot from behind",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists often explain this as perfectionism: the finish line moves every time you get close to it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a person on a long empty street, path stretching ahead",
+          "expression": "thoughtful",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Often, the mind believes flawless work keeps you safe from criticism, so one tiny flaw can feel like danger.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close up of an anxious face lit by soft window light",
+          "expression": "anxious",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Try a gentler rule: decide what done looks like before you start, then stop when you reach it.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "hand writing a short list in a journal on a desk",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Then ask what a kind friend would say. Probably, it looks good, and you did enough. Borrow that sentence.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "two friends talking warmly at a cafe table",
+          "expression": "happy",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "The full deep-dive on why this happens is on my channel. Follow for more gentle psychology lessons.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person smiling and walking away from a wall with a straight picture frame, warm light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "person standing in a hallway tilting their head at a picture frame on the wall, strong contrast lighting",
+      "expression": "thoughtful",
+      "background": "home",
+      "objects": []
+    }
+  }
+}

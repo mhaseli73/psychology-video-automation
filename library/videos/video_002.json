@@ -1,0 +1,576 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Why You Feel Exhausted After a Day That Looked Easy",
+  "theme": "Everyday Psychology",
+  "topic_angle": "Invisible mental load: tiny decisions, task switching, background reminders and emotional effort all use real energy",
+  "style": "story",
+  "thumb_text": "TIRED BUT WHY",
+  "thumb_highlight": "TIRED",
+  "long": {
+    "title": "Why You Feel Exhausted After a Day That Looked Easy",
+    "narration": "It is six in the evening, and you are sitting on the sofa with your coat still on, too tired to move. Nothing big happened today. No emergency, no heavy lifting, no long run. Yet your whole body feels like it carried something heavy. You look at your list. Almost everything is crossed off. It all seemed so small this morning, which makes this tiredness confusing. Many people experience this, and then quietly decide something is wrong with them. They call themselves lazy, or weak, or bad at adulthood. But psychologists often explain it differently. Your brain is never idle. It uses real energy all day, even when your body barely moves. Think about your morning. You switched off an alarm, chose clothes, remembered the bins, and wondered whether you had answered that message. None of those choices felt important. Each took a second. But every small decision draws a little from the same limited supply of attention. Then came the email you wrote twice, the meeting where you smiled and nodded, and the text you answered while thinking about something else. Each time you switch tasks, your mind must let go of one thing and load another. That switch is never completely free. Now add everything you were holding in the background. The call you must make. The birthday you must not forget. The reply you still owe. Your mind keeps those reminders alive all day, like browser tabs left open. You cannot see them, but they quietly use energy. There is one more kind of work almost nobody counts. It is the work of managing how you look and sound to others. You stayed polite when someone was rude. You kept your voice bright when you felt flat. Many people call this emotional effort, and it is real. So here is the quiet truth. A day can look easy from the outside and still ask a great deal from the inside. Your tiredness is not proof that you did nothing. Often it is proof that you did many things nobody could see. If this is helping you understand your own mind, consider liking this video and subscribing, because it helps me share these reminders with more people. Now let us look at what helps. None of this is about fixing yourself. It is about working with how a mind really behaves. First, name the invisible work. At the end of the day, take one minute and list the small mental jobs you handled. Maybe twelve food decisions, ten messages, and one friend you comforted. Seeing it written down turns vague guilt into simple understanding. Second, bundle small decisions. Choose your clothes or your lunch the night before, so tomorrow morning holds fewer tiny choices. Third, write reminders down. A notebook or calendar can hold the open tabs for you, so your mind does not have to. Fourth, take short breaks that are real breaks. Looking out of a window for two minutes is gentler than switching to a new screen. Scrolling feels like rest, but it often asks your attention to keep working. A quiet cup of tea can be a better pause. Fifth, give yourself credit. Imagine a good friend telling you they felt tired after a day like yours. You would never call them lazy. You would say, of course you are tired, you carried a lot today. You are allowed to say that sentence to yourself. Some days will still feel long, and that is normal. Many people find that simply understanding why makes the tiredness feel lighter. Go back to that sofa. This time your coat is off and your tea is warm. You are still tired, but you understand it. You are no longer arguing with yourself about where your energy went. You are thinking, I did plenty today, and that is enough. That small shift from blame to understanding can change the whole evening. It is a gentle place to begin. Tomorrow, try noticing just one invisible job your mind does. Do not judge it. Simply notice it, and be kinder about its cost. If this felt familiar, please leave a comment and tell me which invisible job wears you out the most. I read every one. And stay with me, because next time we are looking at Why You Can Feel Lonely in a Room Full of People.",
+    "description": "It is the end of a day with no emergencies, no heavy lifting and nothing dramatic, and yet you feel completely drained. In this video, we explore why a day that looked easy can still leave you exhausted, and why that tiredness is not a sign that you are lazy or weak.\n\nMany people experience a hidden kind of effort. It comes from tiny decisions, switching between tasks, holding reminders in the background, and managing how we look and sound to other people. Psychologists often describe this as mental load. We follow one ordinary evening on the sofa and explain each piece of it in plain, friendly language, so you can recognise it in your own life.\n\nYou will also find five gentle ideas you can try: naming the invisible work, bundling small decisions, writing reminders down, taking short breaks that are real breaks, and giving yourself the same credit you would give a good friend. None of this is about fixing yourself. It is about understanding how a busy mind really works, and being kinder about what it carries. If this speaks to you, share your own experience in the comments.",
+    "tags": [
+      "mental load",
+      "mental fatigue",
+      "decision fatigue",
+      "task switching",
+      "why am i always tired",
+      "emotional exhaustion",
+      "everyday psychology",
+      "self care",
+      "burnout signs"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "It is six in the evening, and you are sitting on the sofa with your coat still on, too tired to move.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa in a coat, slumped, evening light from a window",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Nothing big happened today. No emergency, no heavy lifting, no long run. Yet your whole body feels like it carried something heavy.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of tired eyes and a hand resting on the forehead",
+          "expression": "tired",
+          "background": "home",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You look at your list. Almost everything is crossed off. It all seemed so small this morning, which makes this tiredness confusing.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands holding a journal with a crossed off list",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Many people experience this, and then quietly decide something is wrong with them. They call themselves lazy, or weak, or bad at adulthood.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "seen from behind, sitting on the edge of a bed with shoulders dropped",
+          "expression": "sad",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "But psychologists often explain it differently. Your brain is never idle. It uses real energy all day, even when your body barely moves.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "person sitting still at a desk, soft light, calm and thoughtful",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Think about your morning. You switched off an alarm, chose clothes, remembered the bins, and wondered whether you had answered that message.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "waking up in bed, reaching for a phone on the bedside in early light",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "phone",
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "None of those choices felt important. Each took a second. But every small decision draws a little from the same limited supply of attention.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "standing in front of a mirror, choosing between two shirts",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Then came the email you wrote twice, the meeting where you smiled and nodded, and the text you answered while thinking about something else.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "over the shoulder shot of typing on a laptop in a bright office",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Each time you switch tasks, your mind must let go of one thing and load another. That switch is never completely free.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of a hand moving from a laptop keyboard to a phone",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "laptop",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Now add everything you were holding in the background. The call you must make. The birthday you must not forget. The reply you still owe.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of a calendar with several marked dates, soft focus person behind",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "Your mind keeps those reminders alive all day, like browser tabs left open. You cannot see them, but they quietly use energy.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "face lit by a laptop screen full of many open windows, late light",
+          "expression": "anxious",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "There is one more kind of work almost nobody counts. It is the work of managing how you look and sound to others.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person smiling politely in a cafe while their eyes look tired",
+          "expression": "neutral",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "You stayed polite when someone was rude. You kept your voice bright when you felt flat. Many people call this emotional effort, and it is real.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two colleagues talking in an office, one forcing a smile",
+          "expression": "worried",
+          "background": "office",
+          "objects": []
+        }
+      },
+      {
+        "narration": "So here is the quiet truth. A day can look easy from the outside and still ask a great deal from the inside.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a person sitting calmly at a desk by a window, looks peaceful from afar",
+          "expression": "thoughtful",
+          "background": "office",
+          "objects": [
+            "window",
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Your tiredness is not proof that you did nothing. Often it is proof that you did many things nobody could see.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close up of a thoughtful face with warm side light",
+          "expression": "thoughtful",
+          "background": "plain",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind, consider liking this video and subscribing, because it helps me share these reminders with more people.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person drinking tea by a window, calm morning light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "tea",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Now let us look at what helps. None of this is about fixing yourself. It is about working with how a mind really behaves.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person walking alone in a park in soft afternoon light",
+          "expression": "hopeful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "First, name the invisible work. At the end of the day, take one minute and list the small mental jobs you handled.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "writing in a journal at a desk, close up of pen and hand",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Maybe twelve food decisions, ten messages, and one friend you comforted. Seeing it written down turns vague guilt into simple understanding.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of a journal page with a short handwritten list, lamp light",
+          "expression": "relieved",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Second, bundle small decisions. Choose your clothes or your lunch the night before, so tomorrow morning holds fewer tiny choices.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "laying out clothes on a chair in the evening",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Third, write reminders down. A notebook or calendar can hold the open tabs for you, so your mind does not have to.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "hand writing a note on a wall calendar",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "Fourth, take short breaks that are real breaks. Looking out of a window for two minutes is gentler than switching to a new screen.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "standing at a window looking out, shot from behind, silhouette",
+          "expression": "peaceful",
+          "background": "office",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Scrolling feels like rest, but it often asks your attention to keep working. A quiet cup of tea can be a better pause.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands holding a warm cup of tea, phone left face down nearby",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "tea",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Fifth, give yourself credit. Imagine a good friend telling you they felt tired after a day like yours. You would never call them lazy.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "two friends talking on a sofa, one listening kindly",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "You would say, of course you are tired, you carried a lot today. You are allowed to say that sentence to yourself.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close up of a gentle smile, soft window light",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Some days will still feel long, and that is normal. Many people find that simply understanding why makes the tiredness feel lighter.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a person walking along a quiet street at dusk",
+          "expression": "tired",
+          "background": "street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Go back to that sofa. This time your coat is off and your tea is warm. You are still tired, but you understand it.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa with a blanket and a cup of tea, warm lamp light",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "You are no longer arguing with yourself about where your energy went. You are thinking, I did plenty today, and that is enough.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of a peaceful face, eyes closed, soft light",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": []
+        }
+      },
+      {
+        "narration": "That small shift from blame to understanding can change the whole evening. It is a gentle place to begin.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "evening window view with soft golden light and a plant on the sill",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Tomorrow, try noticing just one invisible job your mind does. Do not judge it. Simply notice it, and be kinder about its cost.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person at a desk in morning light, pausing and looking up thoughtfully",
+          "expression": "hopeful",
+          "background": "desk",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If this felt familiar, please leave a comment and tell me which invisible job wears you out the most. I read every one.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands typing a comment on a phone, warm light",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "And stay with me, because next time we are looking at Why You Can Feel Lonely in a Room Full of People.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person standing alone at a window at dusk, shot from behind",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "close up portrait on the right side of the frame, tired person resting their head on one hand, dramatic side lighting, left side of the frame left empty and dark",
+      "expression": "tired",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Why You Are Tired When You Did Nothing Today",
+    "narration": "You get home from a quiet day at work and fall onto the bed, still wearing your shoes. You did not carry boxes or climb hills. So why does it feel like you ran a marathon? Psychologists explain that deciding, remembering and staying polite all use real energy, even when your body sits still. Think of a laptop with forty tabs open. Nothing looks busy on the screen, but the battery drains fast. Your mind does the same with reminders, small choices and the effort of being pleasant to everyone. So tonight, instead of asking what is wrong with you, say: I carried a lot today. Then write down one invisible job your mind handled, and let that be enough for today. If you want the full explanation, the complete video is on my channel. Follow for more gentle psychology lessons.",
+    "description": "You spent the whole day sitting down, and you still feel like you ran a marathon. This short explains why that happens, and why it does not mean something is wrong with you.\n\nMany people experience a quiet kind of tiredness that comes from thinking, deciding, remembering and staying polite all day long. Psychologists often explain that mental effort uses real energy, even when your body barely moves. A simple picture helps: imagine a laptop with forty tabs open. Nothing looks busy on the screen, yet the battery drains fast. Your mind can work in a very similar way.\n\nIn under a minute, you will hear one clear idea and one small habit to try tonight: noticing the invisible jobs your mind handled, and letting yourself count them as real work. It is a gentle, kind way to look at an ordinary tired evening. If you want the full explanation, with a story, five practical ideas and a calm walk through each step, the complete video is waiting on the channel. Follow for more short, friendly lessons about everyday psychology.",
+    "tags": [
+      "mental fatigue",
+      "mental load",
+      "why am i tired",
+      "psychology facts",
+      "decision fatigue",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You get home from a quiet day at work and fall onto the bed, still wearing your shoes.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "lying across a bed in work clothes and shoes, dim evening light",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "You did not carry boxes or climb hills. So why does it feel like you ran a marathon?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of tired face resting on a pillow",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists explain that deciding, remembering and staying polite all use real energy, even when your body sits still.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "sitting very still at a desk, soft light, calm face",
+          "expression": "thoughtful",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Think of a laptop with forty tabs open. Nothing looks busy on the screen, but the battery drains fast.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of a laptop screen full of open windows, face reflected in the glow",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Your mind does the same with reminders, small choices and the effort of being pleasant to everyone.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "smiling politely at a colleague in an office, eyes tired",
+          "expression": "neutral",
+          "background": "office",
+          "objects": []
+        }
+      },
+      {
+        "narration": "So tonight, instead of asking what is wrong with you, say: I carried a lot today.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "sitting on a sofa holding a cup of tea, warm lamp light",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Then write down one invisible job your mind handled, and let that be enough for today.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "close up of a hand writing in a journal by lamp light",
+          "expression": "peaceful",
+          "background": "desk",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "If you want the full explanation, the complete video is on my channel. Follow for more gentle psychology lessons.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "looking out of a window at sunset, silhouette from behind",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "tired person lying face down on a bed in dim light, strong contrast, simple composition",
+      "expression": "tired",
+      "background": "bedroom",
+      "objects": [
+        "bed"
+      ]
+    }
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "id": "finance_001",
+  "enabled": true,
+  "title": "Why Your Mind Gets Loudest at 2 AM",
+  "theme": "Everyday Psychology",
+  "topic_angle": "Night-time rumination: a tired, undistracted mind makes worries feel bigger and more urgent than they are",
+  "style": "problem_solution",
+  "thumb_text": "2 AM THOUGHTS",
+  "thumb_highlight": "THOUGHTS",
+  "long": {
+    "title": "Why Your Mind Gets Loudest at 2 AM",
+    "narration": "It is two in the morning, and the house is silent. You lie in the dark while your mind decides now is the perfect time to think. Suddenly you remember an awkward email, a bill, a harsh word from last week. Each thought arrives like an alarm. Many people know this feeling. The day was fine. But when the lights go out, your mind turns the volume up. That sudden quiet is where the trouble begins, and there is a clear reason for it. So why does this happen? At night, your mind is not louder. It is just less distracted. All day, you are busy. Work, messages, and conversations fill every gap and cover your worries, like music over a leaking tap. At night, the music stops. The room is dark, nothing asks for your attention, and the waiting worries finally get their turn. There is a second reason. Psychologists often call it an open loop: a task or decision that is still waiting. At night, you cannot do anything about them. No calls, no emails, no plans. So your brain does the only thing left. It circles. Then there is tiredness. A tired brain is not a calm brain. When you are worn out, small problems feel bigger. Imagine the same worry at noon, with sunlight and coffee. It feels small. At 2 AM, it feels like a disaster. Nothing about the problem changed. Only the setting did. A tired mind in the dark acts like a magnifying glass. A forgotten email becomes proof that you are bad at your job. A small argument becomes proof that everyone is tired of you. Many people make it worse. They try to solve everything right now, in bed, with the least energy they have. Or they fight the thoughts. They tell themselves to stop thinking. But pushing a thought away often makes it come back stronger. Psychologists often explain that rumination feels like problem solving, but it usually is not. It repeats the worry without finding an answer. Think of a hamster wheel. You feel like you are running somewhere, yet by morning you are in the same place, only more tired. If this is helping you understand your own mind, consider liking this video and subscribing, so I can share these gentle reminders with more people. So what can you do? The goal is not silence. It is to change how you treat what your mind says. Here is one idea many people find helpful. Keep a notebook by your bed, and write each worry down in one short line. Writing it down sends your brain a message: this thought is saved. You do not have to hold it all night. Another idea is a small sentence to say to yourself: This is a night thought. I will look at it again in daylight. That sentence admits the worry is real. It also reminds you that a tired mind is a poor judge. You are not arguing with the thought, and you are not calling it silly. You are only moving the meeting to a better time. A third idea is to give your attention a gentler place to land. Slow breathing, dim light, or a few calm pages can help. If you leave the bed, keep the lights low and your phone away. Daytime matters too. A short walk, and a moment to write tomorrow's list before evening, can leave fewer open loops waiting. Be gentle with yourself on bad nights. One loud night does not mean something is wrong with you. It means you are human. If the nights stay heavy for a long time, talk with a doctor or someone you trust. You deserve real support. The next time your mind starts shouting in the dark, picture it as a tired friend who is talking too loudly. You do not have to agree with every word. You can listen kindly, write it down, and say, we will talk in the morning. And in the morning, with light in the room and rest behind you, you may find the worry has shrunk to its real size. If this felt familiar, I would love to hear about your own 2 AM thoughts. Please leave a comment and tell me what helps you. Thank you for staying with me. Next time, we are looking at Why You Feel Exhausted After a Day That Looked Easy. Sleep well.",
+    "description": "It is the middle of the night, the house is quiet, and your mind suddenly remembers every awkward email, every unpaid bill and every careless word from the past week. If this sounds familiar, you are far from alone. Many people find that worries feel loudest exactly when they need rest the most.\n\nIn this video, we look at why the night mind behaves this way. During the day, work, messages and conversations keep your attention busy. At night, that noise fades, your brain notices every unfinished task, and tiredness makes small problems feel heavier and harsher. Psychologists often describe the habit of replaying the same worry again and again as rumination, and it can feel like problem solving even when it leads nowhere.\n\nYou will also hear a few gentle, practical ideas: writing a worry down in one short line, saying a calm sentence to yourself, giving your attention a softer place to land, and leaving fewer open loops for the dark. This video is for education and reassurance, not personal or medical advice. If your nights stay heavy for a long time, speaking with a doctor or someone you trust is always a kind step. If this felt like your own story, share your experience in the comments.",
+    "tags": [
+      "overthinking at night",
+      "rumination",
+      "cant sleep",
+      "racing thoughts",
+      "night anxiety",
+      "everyday psychology",
+      "calm your mind",
+      "worry"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "It is two in the morning, and the house is silent. You lie in the dark while your mind decides now is the perfect time to think.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "lying awake in bed in the dark, wide shot from the foot of the bed, faint glow of a digital clock",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "bed",
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "Suddenly you remember an awkward email, a bill, a harsh word from last week. Each thought arrives like an alarm.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of eyes opening in the dark, moody shadows",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Many people know this feeling. The day was fine. But when the lights go out, your mind turns the volume up.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "silhouette of a person sitting on the edge of a bed, back to the camera, moonlight through a window",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "bed",
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "That sudden quiet is where the trouble begins, and there is a clear reason for it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a dark hallway with a faint light under a door, no people",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "door"
+          ]
+        }
+      },
+      {
+        "narration": "So why does this happen? At night, your mind is not louder. It is just less distracted.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close up of a person on a pillow staring at the ceiling, soft shadows",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "All day, you are busy. Work, messages, and conversations fill every gap and cover your worries, like music over a leaking tap.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "busy daytime office, person walking past a desk with a laptop and phone, bright natural light",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "laptop",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "At night, the music stops. The room is dark, nothing asks for your attention, and the waiting worries finally get their turn.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "empty dark living room, a single person sitting alone on a sofa, quiet blue light",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "There is a second reason. Psychologists often call it an open loop: a task or decision that is still waiting.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up of a calendar on a wall with circled dates, soft lamp light",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "At night, you cannot do anything about them. No calls, no emails, no plans. So your brain does the only thing left. It circles.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "person lying on their side in bed holding a phone with the screen dark, shallow depth of field",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "phone",
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Then there is tiredness. A tired brain is not a calm brain. When you are worn out, small problems feel bigger.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of tired eyes rubbed by a hand, dim warm light",
+          "expression": "tired",
+          "background": "room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Imagine the same worry at noon, with sunlight and coffee. It feels small. At 2 AM, it feels like a disaster.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "bright cafe table at noon, person smiling slightly with a coffee, golden sunlight",
+          "expression": "peaceful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Nothing about the problem changed. Only the setting did. A tired mind in the dark acts like a magnifying glass.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "same person in a dark bedroom, face lit by a cold bedside light, cinematic contrast",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "A forgotten email becomes proof that you are bad at your job. A small argument becomes proof that everyone is tired of you.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "over the shoulder shot of a laptop on a bed, glowing screen in a dark room",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "laptop",
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Many people make it worse. They try to solve everything right now, in bed, with the least energy they have.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person sitting up in bed pressing hands to temples, lamp casting long shadows",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Or they fight the thoughts. They tell themselves to stop thinking. But pushing a thought away often makes it come back stronger.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "close up of hands gripping a bedsheet tightly, moody low light",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists often explain that rumination feels like problem solving, but it usually is not. It repeats the worry without finding an answer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "person pacing slowly in a dim hallway at night, wide shot",
+          "expression": "tired",
+          "background": "home",
+          "objects": [
+            "door"
+          ]
+        }
+      },
+      {
+        "narration": "Think of a hamster wheel. You feel like you are running somewhere, yet by morning you are in the same place, only more tired.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person staring out of a window at a grey dawn, arms crossed, soft early light",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you understand your own mind, consider liking this video and subscribing, so I can share these gentle reminders with more people.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person sitting comfortably on a sofa with a warm cup of tea, soft lamp light, gentle smile",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "tea",
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "So what can you do? The goal is not silence. It is to change how you treat what your mind says.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "close up of a person taking a slow calm breath, eyes closed, soft window light",
+          "expression": "peaceful",
+          "background": "room",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Here is one idea many people find helpful. Keep a notebook by your bed, and write each worry down in one short line.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "hand writing in a journal on a bedside table, small lamp glow",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "journal",
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Writing it down sends your brain a message: this thought is saved. You do not have to hold it all night.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "close up of a pen resting on an open journal page, soft warm light",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Another idea is a small sentence to say to yourself: This is a night thought. I will look at it again in daylight.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person lying in bed with eyes half closed, quietly speaking, calm blue night light",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "That sentence admits the worry is real. It also reminds you that a tired mind is a poor judge.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "person sitting by a window at night looking at the moon, silhouette",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "You are not arguing with the thought, and you are not calling it silly. You are only moving the meeting to a better time.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of a calendar page with a morning time circled, soft light",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "calendar",
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "A third idea is to give your attention a gentler place to land. Slow breathing, dim light, or a few calm pages can help.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "person reading a book in a soft armchair, warm lamp, cozy room",
+          "expression": "peaceful",
+          "background": "room",
+          "objects": [
+            "book",
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "If you leave the bed, keep the lights low and your phone away.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "phone lying face down on a dresser while a person walks away down a dim hall",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Daytime matters too. A short walk, and a moment to write tomorrow's list before evening, can leave fewer open loops waiting.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person walking alone in a park at golden hour, wide shot",
+          "expression": "relieved",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Be gentle with yourself on bad nights. One loud night does not mean something is wrong with you. It means you are human.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "close up portrait of a person with a soft kind half smile, morning light",
+          "expression": "peaceful",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "If the nights stay heavy for a long time, talk with a doctor or someone you trust. You deserve real support.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "two friends sitting together on a sofa talking quietly, warm light, one listening",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "sofa",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "The next time your mind starts shouting in the dark, picture it as a tired friend who is talking too loudly.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "person lying in bed looking calmly at the ceiling, a faint smile, soft shadows",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "You do not have to agree with every word. You can listen kindly, write it down, and say, we will talk in the morning.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "over the shoulder shot of a person closing a journal and switching off a lamp",
+          "expression": "peaceful",
+          "background": "bedroom",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "And in the morning, with light in the room and rest behind you, you may find the worry has shrunk to its real size.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person stretching by a bright window at sunrise, warm golden light",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "window",
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "If this felt familiar, I would love to hear about your own 2 AM thoughts. Please leave a comment and tell me what helps you.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "person smiling softly at a kitchen table with a cup of coffee, morning sunlight",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Thank you for staying with me. Next time, we are looking at Why You Feel Exhausted After a Day That Looked Easy. Sleep well.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "wide shot of a peaceful bedroom at dusk, a lamp glowing softly beside a made bed",
+          "expression": "peaceful",
+          "background": "bedroom",
+          "objects": [
+            "bed",
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "dramatic close up portrait on the RIGHT side of the frame, lying awake in the dark with wide tired eyes lit by a faint blue glow, left side of the frame left dark and empty for text",
+      "expression": "worried",
+      "background": "bedroom",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Why Worries Feel So Loud at 2 AM",
+    "narration": "You finally lie down, and then your brain opens a folder called everything that could go wrong. At 2 PM, it is a small worry. At 2 AM, it feels like a verdict on your life. Psychologists often explain it simply: by day, tasks keep you busy. At night, there is finally room. Add tiredness, and thoughts turn harsher. The worry is not bigger. A tired mind just holds a magnifying glass. Forcing thoughts away usually makes them louder. A calmer move is to give them somewhere to go. Keep a notebook by the bed. Write the worry in one line, and say, this is a night thought. Then add: I will look at it in daylight. A rested mind is a fairer judge. If you want the full explanation, the complete video is on my channel right now. Follow for more gentle psychology lessons.",
+    "description": "You finally lie down, the day is over, and your brain starts listing everything that could go wrong. This short explains, in about a minute, why worries feel so loud and so urgent at 2 AM, even when the same worry seemed small at lunchtime.\n\nDuring the day, tasks, messages and conversations keep your attention busy. At night, there is finally room for your mind to look around, and a tired brain tends to see problems as bigger and harsher than they really are. Many people experience this, and it is a very human pattern, not a sign that something is wrong with you.\n\nYou will also hear two simple ideas that many people find useful: writing the worry down in one short line, and reminding yourself that this is a night thought you can look at again in daylight. This short is general education and gentle reassurance, not personal advice. For the complete explanation, with more examples and practical ideas, watch the full video on the channel.",
+    "tags": [
+      "overthinking",
+      "2am thoughts",
+      "rumination",
+      "racing thoughts",
+      "night worries",
+      "psychology facts",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You finally lie down, and then your brain opens a folder called everything that could go wrong.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "lying in bed in the dark with eyes open, ceiling view",
+          "expression": "anxious",
+          "background": "bedroom",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "At 2 PM, it is a small worry. At 2 AM, it feels like a verdict on your life.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "split feeling: person at a bright desk shrugging, cinematic daylight",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "Psychologists often explain it simply: by day, tasks keep you busy. At night, there is finally room.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "person",
+          "action": "empty quiet room at night, a person sitting alone on a chair",
+          "expression": "tired",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Add tiredness, and thoughts turn harsher. The worry is not bigger. A tired mind just holds a magnifying glass.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "person",
+          "action": "close up of tired eyes in dim blue light",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Forcing thoughts away usually makes them louder. A calmer move is to give them somewhere to go.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "person",
+          "action": "hands pressed over a face in the dark",
+          "expression": "worried",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Keep a notebook by the bed. Write the worry in one line, and say, this is a night thought.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "person",
+          "action": "hand writing in a journal by a small lamp",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Then add: I will look at it in daylight. A rested mind is a fairer judge.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "person",
+          "action": "person looking out a window at the first morning light, coffee in hand",
+          "expression": "hopeful",
+          "background": "home",
+          "objects": [
+            "window",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If you want the full explanation, the complete video is on my channel right now. Follow for more gentle psychology lessons.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "person",
+          "action": "person smiling gently at a phone on a sofa, warm light",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "phone",
+            "sofa"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "person",
+      "action": "vertical portrait of a person sitting up in bed in the dark, face half lit by a phone, hand on forehead",
+      "expression": "anxious",
+      "background": "bedroom",
+      "objects": [
+        "phone",
+        "clock"
+      ]
+    }
+  }
+}
