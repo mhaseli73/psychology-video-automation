@@ -1,9 +1,13 @@
-"""Generate scene illustrations via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate editorial fashion scene images via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
-FORCE_REGENERATE=1 is set, so retries don't waste Neurons.
+FORCE_REGENERATE=1 is set.
+
+Style: Editorial fashion photography — realistic, natural light, clean backgrounds,
+full-body or three-quarter body shots. No close-up faces. No minors, no nudity.
+Cloudflare enforces: prompt length must be <= 2048 characters.
 """
 import base64
 import os
@@ -25,16 +29,29 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Consistent style = consistent look across all 30 packages. Do not change lightly.
+# Hard limit from Cloudflare: prompt must be <= 2048 characters.
+MAX_PROMPT_CHARS = 2000
+
 STYLE_PREFIX = (
-    "Flat 2D vector illustration, clean modern cartoon style, "
-    "solid colors, minimal shading, high contrast, "
-    "finance education channel illustration, friendly and professional, "
+    "Editorial fashion photography, ultra-realistic, natural soft daylight, "
+    "clean minimal background, full-body or three-quarter body shot, 50mm lens, "
+    "high-end magazine style, elegant, stylish, aspirational, "
 )
+
 STYLE_SUFFIX = (
-    ", simple composition, clear focal point, "
+    ", clear fashion focal point, realistic fabric texture, natural skin texture, "
     "absolutely no text, no letters, no numbers, no words, "
-    "no signature, no watermark, no logo"
+    "no signature, no watermark, no logo, "
+    "no blood, no wounds, no injuries, no gore, no violence, "
+    "no nudity, no lingerie, no swimwear, no minors, no children, no close-up face"
+)
+
+THUMBNAIL_INSTRUCTION = (
+    "Thumbnail: main fashion model on the RIGHT side of the frame, three-quarter body shot, "
+    "attractive confident young adult woman aged 18-30, stylish outfit, "
+    "clean uncluttered background on the LEFT for text, strong contrast, "
+    "natural fashion editorial lighting, no text, no close-up face, "
+    "no nudity, no lingerie, no swimwear, no minors. "
 )
 
 
@@ -46,53 +63,84 @@ def _as_list(value):
     return list(value)
 
 
+def _short(text, max_len):
+    """Trim text at the nearest space to at most max_len characters."""
+    text = str(text or "").strip()
+    if len(text) <= max_len:
+        return text
+    cut = text[:max_len]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(",.;: ") + "."
+
+
+def _fit_prompt(body: str, suffix: str) -> str:
+    """Return body + suffix, guaranteed <= MAX_PROMPT_CHARS, preserving suffix."""
+    budget = MAX_PROMPT_CHARS - len(suffix)
+    if budget < 100:
+        budget = 100
+    if len(body) > budget:
+        body = body[:budget]
+        if " " in body:
+            body = body.rsplit(" ", 1)[0]
+        body = body.rstrip(",.;: ") + ". "
+    return (body + suffix)[:MAX_PROMPT_CHARS]
+
+
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into a natural-language image prompt."""
-    character = str(visual.get("character", "stickman")).lower()
-    action = str(visual.get("action", "")).strip()
-    expression = str(visual.get("expression", "neutral")).strip()
-    background = str(visual.get("background", "plain")).strip()
-    objects = _as_list(visual.get("objects"))
+    """Convert a scene's visual dict into an editorial fashion image prompt."""
+    character = str(visual.get("character", "fashion_model")).lower()
+    action = _short(visual.get("action", ""), 380)
+    expression = _short(visual.get("expression", "confident"), 60)
+    background = _short(visual.get("background", "apartment"), 60)
+    objects = _as_list(visual.get("objects"))[:6]
 
     parts = [STYLE_PREFIX]
 
     if for_thumbnail:
-        parts.append(
-            "Wide cinematic composition. Main character positioned on the RIGHT third "
-            "of the frame, filling roughly 45% of the frame height. "
-            "The LEFT two-thirds is mostly open, uncluttered background. "
-            "Bold, dramatic, exaggerated expression. High color contrast. "
-        )
+        parts.append(THUMBNAIL_INSTRUCTION)
 
     if character in ("none", "object_only", "no_character"):
         if action:
-            parts.append(f"Still-life composition: {action}. ")
+            parts.append(f"Fashion still-life composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
-        subject = action or "standing"
-        parts.append(f"A simple stylized human character {subject}. ")
-        parts.append(f"The character has a {expression} expression. ")
+        subject = action or "standing in a stylish outfit"
+        parts.append(
+            "A beautiful young adult woman aged 18-30, fashion model, natural beauty, "
+            f"well-groomed, confident, elegant, {subject}. "
+        )
+        parts.append(
+            f"Natural {expression} expression. "
+            "Full-body or three-quarter body editorial fashion shot, not a close-up, "
+            "natural skin and fabric texture. "
+        )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
 
     parts.append(f"Setting: {background}. ")
-    parts.append(STYLE_SUFFIX)
-    return "".join(parts)
+
+    body = "".join(parts)
+    return _fit_prompt(body, STYLE_SUFFIX)
 
 
 def generate_image(prompt: str) -> bytes:
     """POST to Cloudflare and return raw image bytes.
 
-    Cloudflare's flux-1-schnell does NOT accept width/height — only prompt and
-    steps (max 8). Sending width/height causes HTTP 400. The model returns a
-    default-size image (usually 1024x1024) which we resize locally.
+    Handles 429 rate limiting and specific Error 4006 (Daily Quota Exhausted).
+    Cloudflare flux-1-schnell accepts only prompt and steps (max 8).
+    Prompt length must be <= 2048 characters.
     """
-    # Note: steps is optional (max 8). 4 is the documented default.
+    if len(prompt) > 2048:
+        prompt = prompt[:2048].rsplit(" ", 1)[0]
+        print(f"  WARNING: prompt trimmed to {len(prompt)} chars for Cloudflare limit.")
+
     payload = {"prompt": prompt, "steps": 4}
     headers = {"Authorization": f"Bearer {CF_API_TOKEN}"}
 
-    for attempt in range(1, 5):
+    max_attempts = 5
+    for attempt in range(1, max_attempts + 1):
         try:
             r = requests.post(ENDPOINT, headers=headers, json=payload, timeout=90)
 
@@ -104,30 +152,36 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
+                time.sleep(2)  # Prevent rapid-fire Cloudflare blocks
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
-                wait = 15 * attempt
-                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/4...")
+                try:
+                    error_code = r.json().get("errors", [{}])[0].get("code")
+                    if error_code == 4006:
+                        raise RuntimeError(
+                            "Cloudflare Daily Quota Exhausted (Error 4006). "
+                            "Wait for the quota to reset at 00:00 UTC (03:30 Iran time)."
+                        )
+                except (ValueError, IndexError, KeyError):
+                    pass
+
+                wait = 30 * attempt
+                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/{max_attempts}...")
                 time.sleep(wait)
                 continue
 
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
 
         except (requests.RequestException, RuntimeError) as error:
-            print(f"  Attempt {attempt}/4 failed: {error}")
-            if attempt == 4:
-                raise
-            time.sleep(5 * attempt)
+            print(f"  Attempt {attempt}/{max_attempts} failed: {error}")
+            if attempt == max_attempts:
+                raise RuntimeError(f"Failed to generate image after {max_attempts} attempts.")
+            time.sleep(10 * attempt)
 
 
 def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
-    """Decode, crop to the target aspect ratio, resize with LANCZOS, save as JPEG.
-
-    The model returns a default square-ish image. We center-crop to the
-    requested aspect ratio first, then resize to the exact video dimensions.
-    This guarantees the output can never be 'bigger than the frame'.
-    """
+    """Decode, crop to target aspect ratio, resize with LANCZOS, save as JPEG."""
     img = Image.open(BytesIO(raw)).convert("RGB")
     target_w, target_h = target_size
     target_ratio = target_w / target_h
@@ -135,14 +189,11 @@ def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
     src_ratio = src_w / src_h
 
     if abs(src_ratio - target_ratio) > 0.01:
-        # Center-crop to the target aspect ratio before resizing.
         if src_ratio > target_ratio:
-            # Source is wider — crop left/right
             new_w = int(src_h * target_ratio)
             left = (src_w - new_w) // 2
             img = img.crop((left, 0, left + new_w, src_h))
         else:
-            # Source is taller — crop top/bottom
             new_h = int(src_w / target_ratio)
             top = (src_h - new_h) // 2
             img = img.crop((0, top, src_w, top + new_h))
@@ -184,8 +235,7 @@ def main():
         is_short = video_type == "short"
         final_size = (1080, 1920) if is_short else (1920, 1080)
 
-        scenes = data.get("scenes", [])
-        for scene in scenes:
+        for scene in data.get("scenes", []):
             path = images_dir / f"{video_type}_scene_{scene['scene_id']}.jpg"
             assets.append(str(path))
 
@@ -195,13 +245,12 @@ def main():
                 continue
 
             prompt = build_prompt(scene.get("visual", {}))
-            print(f"  [{video_type} scene {scene['scene_id']}] generating...")
+            print(f"  [{video_type} scene {scene['scene_id']}] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, path, final_size)
             print(f"    -> {path.name}")
             generated += 1
 
-        # Thumbnail art — same fixed-size approach.
         thumb_path = images_dir / f"{video_type}_thumb_art.jpg"
         assets.append(str(thumb_path))
         if _already_ok(thumb_path):
@@ -209,7 +258,7 @@ def main():
             cached += 1
         else:
             prompt = build_prompt(data.get("thumbnail_visual", {}), for_thumbnail=True)
-            print(f"  [{video_type} thumbnail] generating...")
+            print(f"  [{video_type} thumbnail] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, thumb_path, final_size)
             print(f"    -> {thumb_path.name}")
