@@ -1,0 +1,738 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "Shoes and Bags: The Simple Way to Make Everyday Outfits Look Intentional",
+  "theme": "Fashion & Style",
+  "topic_angle": "Coordinating shoe and bag formality, colour temperature, scale and practical use without rigid matching rules.",
+  "style": "problem_solution",
+  "thumb_text": "SHOES + BAGS",
+  "thumb_highlight": "INTENTIONAL",
+  "long": {
+    "title": "Shoes and Bags: The Simple Way to Make Everyday Outfits Look Intentional",
+    "narration": "You are ready to leave, but the outfit feels slightly unfinished. It is to make their level of formality feel related. A structured bag and polished loafers create a different mood from a soft canvas tote and simple trainers. Matching shoes and bags exactly can look coordinated, but it is not a rule you need to follow. That might be a similar colour family, a comparable texture, a shared level of structure, or the same overall mood. Black shoes can sit comfortably beside a charcoal or black bag. Pay attention to warm and cool tones. These are useful starting points, not unbreakable rules. A very delicate shoe with an oversized, heavily structured bag can create a contrast that feels deliberate or slightly disconnected. Formality matters just as much. The pieces should seem appropriate for the same day. Smooth leather, suede-like surfaces, woven materials, and canvas each create a different effect. A small bag may look elegant but fail to hold what you need for work or travel. Choose the size that fits the day. Check the fit, sole, heel stability, and how the shoe feels on the floor where you will actually walk. When buying shoes, check the sole attachment, stitching, lining, and whether the material bends comfortably. EU guidance says multi-fibre textile products must list the constituent fibres by name and percentage in descending order. Create a small accessory palette instead of buying a new bag for every outfit. The exact number should reflect your routine. The navy and white clothing keeps the overall combination clean. Keep the shoes relaxed too. The bag does not have to match the shoes exactly. Before buying another accessory, try it with at least three outfits. Think about cost per wear. If it is reserved for one rare occasion, it may not offer the same practical value, even if the price is low. Avoid leaving accessories crushed at the bottom of a crowded wardrobe. Personal style is not a matching exercise. Use a simple three-question check before leaving: do the shoes suit the occasion, does the bag suit the amount you need to carry, and do both feel connected to the outfit? Practical styling should make getting dressed easier, not create another set of rules. Notice whether you naturally repeat warm tones, dark neutrals, simple shapes, or particular textures. Shoes that allow you to walk naturally and a bag that sits comfortably on your shoulder will help you feel more at ease throughout the day. Perhaps your current bag is too small for work, your everyday shoes are uncomfortable, or you lack a casual option. When you can see your options, you are more likely to use them and less likely to buy duplicates because you forgot what you already own. Leave a comment below. If you want more realistic ways to build outfits from pieces you already own, consider liking this video and subscribing. What is the one wardrobe question you want answered next? Start by thinking about where you are going. The useful choice is the one that suits the setting and the rest of your outfit. Look at the whole outfit in a mirror and decide whether the accessories balance the visual weight of the clothes. A polished leather loafer and a structured bag can support a smart-casual outfit. Repeating one texture elsewhere in the outfit can help the accessories feel considered. Think about function before appearance. Try a navy blazer, white shirt, straight-leg jeans, tan loafers, and a structured dark brown bag. For an evening outfit, you might choose a simple dark dress, understated shoes, and a compact bag. If a bag is used several times each week, its cost may be spread across many outfits. Care affects appearance. Do not let a small accessory mismatch make you feel that an outfit has failed. Remember that comfort is part of elegance. The clothes are fine, the colours work, and yet the shoes and bag seem to belong to two different plans. The solution is not to make them identical. Neither combination is automatically better. Instead, repeat one visual quality.",
+    "description": "This practical guide helps you solve a real wardrobe problem: coordinating shoe and bag formality, colour temperature, scale and practical use without rigid matching rules. You will learn how to assess the details that matter, make thoughtful choices, and build outfits from pieces that suit your everyday life. The advice is designed for young adult women who want to look polished without assuming a large budget.\n\nRather than treating style as a list of rigid rules, this video offers specific checks, wearable outfit combinations, and ways to decide whether a purchase will earn a place in your wardrobe. Use the ideas with the clothes, climate, and routine you already have.\n\nNote: The visual images in this video are AI-generated illustrations, not photographs of real individuals.\n\nSources: https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/indexamp_en.htm",
+    "tags": [
+      "fashion tips",
+      "personal style",
+      "wardrobe advice",
+      "style on budget",
+      "outfit ideas",
+      "smart shopping",
+      "women fashion"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "You are ready to leave, but the outfit feels slightly unfinished. It is to make their level of formality feel related.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A structured bag and polished loafers create a different mood from a soft canvas tote and simple trainers. Matching shoes and bags exactly can look coordinated, but it is not a rule you need to follow.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "That might be a similar colour family, a comparable texture, a shared level of structure, or the same overall mood.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "focused",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Black shoes can sit comfortably beside a charcoal or black bag. Pay attention to warm and cool tones.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "thoughtful",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "These are useful starting points, not unbreakable rules.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "neutral",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A very delicate shoe with an oversized, heavily structured bag can create a contrast that feels deliberate or slightly disconnected. Formality matters just as much.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "gentle",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The pieces should seem appropriate for the same day.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Smooth leather, suede-like surfaces, woven materials, and canvas each create a different effect. A small bag may look elegant but fail to hold what you need for work or travel.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Choose the size that fits the day.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Check the fit, sole, heel stability, and how the shoe feels on the floor where you will actually walk. When buying shoes, check the sole attachment, stitching, lining, and whether the material bends comfortably.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "EU guidance says multi-fibre textile products must list the constituent fibres by name and percentage in descending order.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "focused",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Create a small accessory palette instead of buying a new bag for every outfit. The exact number should reflect your routine.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "thoughtful",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The navy and white clothing keeps the overall combination clean.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "neutral",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Keep the shoes relaxed too. The bag does not have to match the shoes exactly.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "gentle",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Before buying another accessory, try it with at least three outfits.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Think about cost per wear. If it is reserved for one rare occasion, it may not offer the same practical value, even if the price is low.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Avoid leaving accessories crushed at the bottom of a crowded wardrobe.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Personal style is not a matching exercise. Use a simple three-question check before leaving: do the shoes suit the occasion, does the bag suit the amount you need to carry, and do both feel connected to the outfit?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Practical styling should make getting dressed easier, not create another set of rules. Notice whether you naturally repeat warm tones, dark neutrals, simple shapes, or particular textures.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "focused",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Shoes that allow you to walk naturally and a bag that sits comfortably on your shoulder will help you feel more at ease throughout the day.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "thoughtful",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Perhaps your current bag is too small for work, your everyday shoes are uncomfortable, or you lack a casual option. When you can see your options, you are more likely to use them and less likely to buy duplicates because you forgot what you already own.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "neutral",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Leave a comment below.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "gentle",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "If you want more realistic ways to build outfits from pieces you already own, consider liking this video and subscribing. What is the one wardrobe question you want answered next?",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Start by thinking about where you are going.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The useful choice is the one that suits the setting and the rest of your outfit. Look at the whole outfit in a mirror and decide whether the accessories balance the visual weight of the clothes.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A polished leather loafer and a structured bag can support a smart-casual outfit.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Repeating one texture elsewhere in the outfit can help the accessories feel considered. Think about function before appearance.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "focused",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Try a navy blazer, white shirt, straight-leg jeans, tan loafers, and a structured dark brown bag.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "thoughtful",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "For an evening outfit, you might choose a simple dark dress, understated shoes, and a compact bag. If a bag is used several times each week, its cost may be spread across many outfits.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "neutral",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Care affects appearance.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "gentle",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Do not let a small accessory mismatch make you feel that an outfit has failed. Remember that comfort is part of elegance.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The clothes are fine, the colours work, and yet the shoes and bag seem to belong to two different plans.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The solution is not to make them identical. Neither combination is automatically better.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Instead, repeat one visual quality.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "fashion_model",
+      "action": "horizontal 16:9 editorial fashion photograph, a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture positioned on the RIGHT side in a three-quarter body view, wearing a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; uncluttered LEFT side for text overlay; no brand logos, no text, natural editorial light, realistic fabric and skin texture",
+      "expression": "confident",
+      "background": "apartment",
+      "objects": [
+        "shoes",
+        "bag",
+        "mirror",
+        "phone"
+      ]
+    }
+  },
+  "short": {
+    "title": "Shoes and Bags: The Simple Way to Make Everyday Outfits Look Intentional #Shorts",
+    "narration": "Your shoes and bag do not have to match exactly. They just need to feel as though they belong in the same outfit. Start with formality: polished loafers and a structured bag suit a different mood from trainers and a canvas tote. Then repeat one detail, such as a warm colour family, a similar texture, or a shared level of structure. A tan shoe can work with a dark brown bag without being an exact match. Choose accessories for the day you actually have, not just for the photograph. Watch the full shoes-and-bags guide on my channel, and follow for more ways to dress elegantly without spending more. A practical accessory earns its place when it works across several occasions. Think about comfort, capacity, and the clothes you already reach for most often.",
+    "description": "A quick practical styling lesson about coordinating shoe and bag formality, colour temperature, scale and practical use without rigid matching rules. Try the checks and outfit ideas with pieces you already own, then watch the full long version on the channel for the complete guide.\n\nNote: The visual images in this video are AI-generated illustrations, not photographs of real individuals.\n\nSources: https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/indexamp_en.htm",
+    "tags": [
+      "fashion shorts",
+      "style tips",
+      "wardrobe tips",
+      "outfit ideas",
+      "fashion"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Your shoes and bag do not have to match exactly. They just need to feel as though they belong in the same outfit.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Start with formality: polished loafers and a structured bag suit a different mood from trainers and a canvas tote.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Then repeat one detail, such as a warm colour family, a similar texture, or a shared level of structure.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "focused",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A tan shoe can work with a dark brown bag without being an exact match.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, standing naturally beside the mirror, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "thoughtful",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Choose accessories for the day you actually have, not just for the photograph.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, walking through the setting, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "neutral",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the full shoes-and-bags guide on my channel, and follow for more ways to dress elegantly without spending more.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, wearing the outfit described by the a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; full-body editorial fashion photograph in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; include a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "gentle",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A practical accessory earns its place when it works across several occasions.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, three-quarter body editorial photograph, a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; in the a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "confident",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Think about comfort, capacity, and the clothes you already reach for most often.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "fashion_model",
+          "action": "a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture, full-body view showing the outfit, shoes and accessories; a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; a smartphone, a plain canvas tote bag, a structured dark brown handbag, and simple tan loafers; all clothing plain and unbranded, no visible brand logo; 50mm lens, natural soft daylight, realistic skin and fabric texture",
+          "expression": "calm",
+          "background": "apartment",
+          "objects": [
+            "shoes",
+            "bag",
+            "mirror",
+            "phone"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "fashion_model",
+      "action": "vertical 9:16 editorial fashion photograph, a beautiful young adult woman aged 24 with shoulder-length dark brown hair, natural makeup, healthy skin, and confident posture in a clear three-quarter body view wearing a coordinated palette of a plain navy blazer, a plain white cotton shirt, straight-leg blue jeans, simple tan leather loafers, and a structured dark brown bag, all unbranded; a bright modern apartment hallway with a full-length mirror, light wood console, neutral walls, and natural daylight; clean uncluttered background, no brand logos, natural editorial light",
+      "expression": "confident",
+      "background": "apartment",
+      "objects": [
+        "shoes",
+        "bag",
+        "mirror",
+        "phone"
+      ]
+    }
+  }
+}
