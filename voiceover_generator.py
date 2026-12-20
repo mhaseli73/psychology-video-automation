@@ -1,6 +1,5 @@
 import asyncio
 import os
-import random
 import time
 from pathlib import Path
 
@@ -8,11 +7,13 @@ import edge_tts
 
 from common import clean_for_speech, load_json
 
-# Fixed channel voice: a mature, calm American man. Change it with the TTS_VOICE environment variable.
-DEFAULT_VOICE = "en-US-ChristopherNeural"
+# Fixed channel voice: a warm, natural American female. Change with the TTS_VOICE env variable.
+DEFAULT_VOICE = "en-US-AriaNeural"
 VOICES = [
-    "en-US-ChristopherNeural", "en-US-GuyNeural", "en-US-EricNeural",
-    "en-GB-RyanNeural", "en-AU-WilliamNeural",
+    "en-US-AriaNeural",
+    "en-US-MichelleNeural",
+    "en-US-JennyNeural",
+    "en-US-EmmaMultilingualNeural",
 ]
 
 
@@ -48,8 +49,8 @@ def main():
         raise FileNotFoundError("No scene plan files found in output/scene_plans/")
 
     # One voice for the whole run, so the Short and the long video sound like the same channel.
-    voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE   # one fixed voice = one channel identity
-    print(f"Selected voice for this run: {voice}")
+    voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE
+    print(f"Selected voice for this run: {voice}", flush=True)
 
     for plan_file in plan_files:
         video_type = plan_file.name.replace("_scene_plan.json", "")
@@ -58,16 +59,19 @@ def main():
         script_path = scripts_dir / f"{video_type}_script.json"
         text = load_json(script_path).get("narration", "") if script_path.exists() else ""
         if not text.strip():
-            text = " ".join(s.get("narration", "") for s in load_json(plan_file).get("scenes", []))
+            text = " ".join(
+                str(s.get("narration", "")) for s in load_json(plan_file).get("scenes", [])
+            )
         text = clean_for_speech(text)
         if not text:
             raise RuntimeError(f"No narration text for {video_type}")
 
         output_audio_path = audio_dir / f"{video_type}_narration.mp3"
+        print(f"Processing {video_type}: {len(text.split())} words -> {output_audio_path.name}", flush=True)
         generate_with_retry(text, str(output_audio_path), voice)
-        print(f"Successfully created {output_audio_path}")
+        print(f"Successfully created {output_audio_path}", flush=True)
 
-    print("Voiceover generation complete!")
+    print("Voiceover generation complete!", flush=True)
 
 
 if __name__ == "__main__":
