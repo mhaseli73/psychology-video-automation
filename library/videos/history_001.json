@@ -10,7 +10,7 @@
   "long": {
     "title": "The American Ice Deliveryman: Before Every Kitchen Had a Refrigerator",
     "narration": "A familiar kitchen sound was once the scrape of a heavy block of ice sliding into a wooden cabinet. Before refrigerators became ordinary household machines, keeping food cool depended on a delivery system that arrived at the back door. In many American cities during the early twentieth century, the iceman was part of the daily street scene. His work connected frozen ponds, industrial ice houses, horse-drawn wagons, neighborhood streets, and family kitchens. The story often began months earlier, during winter. Workers cleared snow from a frozen pond and checked the ice before cutting it. Large blocks were separated with specialized tools, moved across the surface, and hauled toward storage. Ice houses insulated the blocks with materials such as sawdust or straw, slowing the melt through warmer months. This was not simply a local convenience; merchants developed businesses that moved natural ice over long distances by rail and ship. By the late nineteenth century, many households used an insulated icebox, commonly built of wood and lined with metal. A large block sat in a compartment near the top. As it melted, the cold air moved down around shelves holding milk, meat, vegetables, and leftovers. The arrangement was simple, but it required attention. Meltwater collected in a pan that had to be emptied, and the block gradually shrank. The iceman carried blocks in different sizes to suit different customers. Families could signal what they needed with a card displayed in a window. A deliveryman used heavy tongs to lift the slippery block, then carried it through a doorway or into a kitchen. The work demanded strength, balance, and familiarity with each route. In a crowded neighborhood, the delivery wagon was part of a larger choreography of vendors, pedestrians, carts, and street traffic. The icebox changed the household routine. Leftovers could be kept for another meal more reliably than before, and fresh foods could remain cool for a limited time. Yet an icebox was not a modern refrigerator. Temperature varied, ice quality and size mattered, and food still required careful handling. Families learned where to place different items and how quickly to use them. A block of ice was therefore both a household resource and a daily reminder that preservation depended on human labor. The business itself was changing. Natural ice harvesting had grown into a major commercial operation, while manufactured ice and improved refrigeration technologies gradually altered the supply chain. Early electric refrigerators existed, but they were expensive and not immediately available to every household. For years, the icebox and the iceman remained familiar features of American life, even as new appliances began appearing in stores. The transition did not happen in one dramatic moment. It unfolded unevenly, shaped by household income, access to electricity, local climate, and the availability of reliable service. Some families continued to depend on delivered ice while others adopted mechanical refrigeration. The old system required a network of workers and regular deliveries; the newer appliance moved much of that work into the home. Today, opening a refrigerator is an almost unconscious gesture. In the 1920s, cold food arrived through a chain of people, tools, transport, and carefully stored winter ice. The iceman’s route reveals how much ordinary domestic comfort once depended on a visible neighborhood service. The delivery route was therefore a form of neighborhood infrastructure, as regular and recognizable as the milk route or the daily post.",
-    "description": "The daily delivery system that kept household food cool before electric refrigerators became common. This documentary reconstructs the material details of boston and other northeastern american cities, 1920s through historically grounded scenes and everyday objects.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian: Keeping your food cool: https://americanhistory.si.edu/explore/stories/keeping-your-food-cool-ice-harvesting-electric-refrigeration\nNational Museum of American History: Before the refrigerator got its hum: https://americanhistory.si.edu/explore/exhibitions/object-project/online/refrigerators/ice-tongs\nNational Park Service: The Icebox, the Predecessor of Modern Refrigeration: https://www.nps.gov/articles/000/the-icebox-the-predecessor-of-modern-refrigeration.htm\nLibrary of Congress: Ice Cold, The Business of Ice: https://blogs.loc.gov/inside_adams/2024/04/business-of-ice/",
+    "description": "The iceman was once a familiar figure on American streets. This documentary follows the journey of natural ice—from winter harvesting and insulated ice houses to horse-drawn delivery wagons and the wooden iceboxes used in homes. Using Boston and the northeastern United States as its setting, it explores how households kept food cool before electric refrigerators became widely accessible.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian: Keeping Your Food Cool — https://americanhistory.si.edu/explore/stories/keeping-your-food-cool-ice-harvesting-electric-refrigeration\nNational Museum of American History: Ice Tongs — https://americanhistory.si.edu/explore/exhibitions/object-project/online/refrigerators/ice-tongs\nNational Park Service: The Icebox, the Predecessor of Modern Refrigeration — https://www.nps.gov/articles/000/the-icebox-the-predecessor-of-modern-refrigeration.htm\nLibrary of Congress: The Business of Ice — https://blogs.loc.gov/inside_adams/2024/04/business-of-ice/",
     "tags": [
       "historical America",
       "everyday American history",
@@ -25,12 +25,13 @@
         "camera": "zoom_in",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: A familiar kitchen sound was once the scrape of a heavy block of ice sliding into a wooden cabinet. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. Interior of a modest 1920s Boston kitchen. Show a large rectangular ice block being slid into the upper compartment of a wooden, metal-lined household icebox; the open door and ice are the unmistakable focal point. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "A modest working-family kitchen in Boston, Massachusetts, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "wooden icebox with metal lining",
+            "clear ice block",
+            "period kitchen shelves"
           ]
         }
       },
@@ -38,13 +39,14 @@
         "narration": "Before refrigerators became ordinary household machines, keeping food cool depended on a delivery system that arrived at the back door.",
         "camera": "pan_left",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Before refrigerators became ordinary household machines, keeping food cool depended on a delivery system that arrived at the back door. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. An ice deliveryman stands at the rear entrance of a brick row house with a heavy ice block held in metal tongs, while a resident waits inside the doorway; make the delivery itself the focal action. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Rear service entrance of a northeastern American city row house, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice block",
+            "long-handled ice tongs",
+            "wooden delivery wagon partly visible"
           ]
         }
       },
@@ -53,12 +55,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: In many American cities during the early twentieth century, the iceman was part of the daily street scene. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. A horse-drawn ice wagon moves along a busy residential street as an iceman prepares a block for delivery; show pedestrians and storefronts as period street life, not as the main subject. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Boston neighborhood street, circa 1925, with brick buildings and period shopfronts.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "horse-drawn ice wagon",
+            "stacked ice blocks",
+            "leather harness"
           ]
         }
       },
@@ -67,12 +70,14 @@
         "camera": "pan_right",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: His work connected frozen ponds, industrial ice houses, horse-drawn wagons, neighborhood streets, and family kitchens. The story often began months earlier, during winter. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. Create a wide documentary composition linking the stages of the trade in one coherent scene: workers at a frozen pond in the distance, a large insulated ice house, and an ice wagon heading toward town; avoid collage panels. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "New England ice-harvesting and distribution landscape in winter, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "frozen pond",
+            "ice house",
+            "horse-drawn wagon",
+            "stacked ice"
           ]
         }
       },
@@ -81,12 +86,13 @@
         "camera": "pan_up",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Workers cleared snow from a frozen pond and checked the ice before cutting it. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. Workers in heavy winter clothing sweep snow from a frozen pond and inspect the exposed surface before harvesting; show the measured, practical nature of the work. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "New England pond in winter, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "wooden snow shovels",
+            "ice auger or measuring tool",
+            "cleared ice surface"
           ]
         }
       },
@@ -94,13 +100,14 @@
         "narration": "Large blocks were separated with specialized tools, moved across the surface, and hauled toward storage.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Large blocks were separated with specialized tools, moved across the surface, and hauled toward storage. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. Show workers cutting large rectangular blocks from a frozen pond with period ice-harvesting saws and guiding the blocks along a cleared channel; keep the tools and block dimensions plausible. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "New England ice pond during winter harvest, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "long ice saws",
+            "rectangular ice blocks",
+            "wooden poles"
           ]
         }
       },
@@ -108,13 +115,15 @@
         "narration": "Ice houses insulated the blocks with materials such as sawdust or straw, slowing the melt through warmer months.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Ice houses insulated the blocks with materials such as sawdust or straw, slowing the melt through warmer months. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. Inside a tall timber ice house, workers carefully stack clear blocks with thick layers of sawdust between them for insulation; show the scale of stored winter ice. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Large New England ice house, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "rough timber walls",
+            "stacked ice blocks",
+            "sawdust",
+            "wooden shovels"
           ]
         }
       },
@@ -122,13 +131,14 @@
         "narration": "This was not simply a local convenience; merchants developed businesses that moved natural ice over long distances by rail and ship.",
         "camera": "pan_left",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: This was not simply a local convenience; merchants developed businesses that moved natural ice over long distances by rail and ship. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. Show a freight train carrying insulated loads of natural ice toward a coastal port, with dockside vessels in the background to suggest long-distance trade without combining unrelated eras. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern American rail yard and harbor, late nineteenth to early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "freight railcars",
+            "cargo crates or insulated ice compartments",
+            "steamship"
           ]
         }
       },
@@ -137,12 +147,14 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: By the late nineteenth century, many households used an insulated icebox, commonly built of wood and lined with metal. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A late-nineteenth-century household icebox stands open, revealing its wooden exterior, metal-lined interior, upper ice compartment, and lower food shelves; present it as a practical domestic appliance. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American home kitchen, late nineteenth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "wooden icebox",
+            "metal lining",
+            "shelves",
+            "period crockery"
           ]
         }
       },
@@ -150,13 +162,14 @@
         "narration": "A large block sat in a compartment near the top.",
         "camera": "pan_right",
         "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: A large block sat in a compartment near the top. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "character": "none",
+          "action": "Photorealistic documentary-style historical reconstruction. Close but not extreme view inside an open icebox, emphasizing a single large block resting in the upper ice compartment above the food storage area. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American household kitchen, circa 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "large ice block",
+            "upper ice chamber",
+            "metal-lined cabinet"
           ]
         }
       },
@@ -165,12 +178,15 @@
         "camera": "pan_up",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: As it melted, the cold air moved down around shelves holding milk, meat, vegetables, and leftovers. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. Show the interior arrangement of a traditional icebox: ice in the upper compartment and food on shelves below, with a subtle visual cue of cool air descending; no modern refrigerator parts. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American home kitchen, circa 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice compartment",
+            "milk bottle",
+            "covered bowl",
+            "vegetables",
+            "meat wrapped in paper"
           ]
         }
       },
@@ -179,12 +195,13 @@
         "camera": "pan_down",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The arrangement was simple, but it required attention. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. A homemaker checks the contents of an icebox and adjusts a covered dish on a shelf, illustrating the daily attention required to manage stored food. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Modest northeastern American kitchen, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "open icebox",
+            "covered food dishes",
+            "glass milk bottle"
           ]
         }
       },
@@ -192,13 +209,15 @@
         "narration": "Meltwater collected in a pan that had to be emptied, and the block gradually shrank.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Meltwater collected in a pan that had to be emptied, and the block gradually shrank. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A household member removes the shallow drip pan beneath an icebox and empties the meltwater into a kitchen sink; the partly reduced ice block is visible inside the cabinet. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "American kitchen, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "drip pan",
+            "meltwater",
+            "icebox",
+            "period sink"
           ]
         }
       },
@@ -207,12 +226,13 @@
         "camera": "pan_left",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The iceman carried blocks in different sizes to suit different customers. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. An iceman selects a smaller ice block from several sizes stacked on his wagon, matching the order to a household's needs. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Residential street beside an ice wagon, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "different-sized ice blocks",
+            "ice tongs",
+            "horse-drawn wagon"
           ]
         }
       },
@@ -221,12 +241,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Families could signal what they needed with a card displayed in a window. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A small delivery-request card is displayed clearly but without readable writing in the window of a modest home; an ice wagon is visible outside on the street. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "Northeastern American residential street, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "window",
+            "blank or indistinct delivery card",
+            "ice wagon"
           ]
         }
       },
@@ -235,12 +256,13 @@
         "camera": "pan_right",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: A deliveryman used heavy tongs to lift the slippery block, then carried it through a doorway or into a kitchen. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. An iceman grips a slippery rectangular block with heavy metal tongs and carries it carefully through a narrow back doorway; emphasize realistic posture and the weight of the ice. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Back entrance of a Boston home, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "metal ice tongs",
+            "large ice block",
+            "wooden threshold"
           ]
         }
       },
@@ -248,13 +270,14 @@
         "narration": "The work demanded strength, balance, and familiarity with each route.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The work demanded strength, balance, and familiarity with each route. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A deliveryman balances a block of ice against his shoulder while walking from the wagon toward a house, his route and practiced movement conveying physical skill. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Residential block in Boston, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice block",
+            "protective carrying pad",
+            "delivery wagon"
           ]
         }
       },
@@ -262,13 +285,15 @@
         "narration": "In a crowded neighborhood, the delivery wagon was part of a larger choreography of vendors, pedestrians, carts, and street traffic.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: In a crowded neighborhood, the delivery wagon was part of a larger choreography of vendors, pedestrians, carts, and street traffic. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A horse-drawn ice wagon navigates a lively neighborhood street among pedestrians, a produce cart, and other horse-drawn vehicles; keep the scene orderly and everyday. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Boston neighborhood commercial street, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice wagon",
+            "produce cart",
+            "period streetlamps",
+            "horse harness"
           ]
         }
       },
@@ -276,13 +301,14 @@
         "narration": "The icebox changed the household routine.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The icebox changed the household routine. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A homemaker opens the icebox to put away groceries, showing how the appliance reorganized the household's daily food routine. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Working-family kitchen, northeastern United States, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "wooden icebox",
+            "grocery basket",
+            "period food containers"
           ]
         }
       },
@@ -291,12 +317,15 @@
         "camera": "pan_left",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Leftovers could be kept for another meal more reliably than before, and fresh foods could remain cool for a limited time. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. Inside an icebox, show milk, wrapped meat, vegetables, and a covered bowl arranged on separate shelves below the ice compartment; the scene should communicate limited but useful cooling. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American home kitchen, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "glass milk bottle",
+            "butcher-paper parcel",
+            "vegetables",
+            "covered bowl",
+            "icebox shelves"
           ]
         }
       },
@@ -305,12 +334,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Yet an icebox was not a modern refrigerator. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A traditional icebox is shown beside an early electric refrigerator in a historically plausible early-twentieth-century appliance showroom, clearly distinguishing their construction and scale. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American appliance shop, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "wooden icebox",
+            "early electric refrigerator",
+            "period display furniture"
           ]
         }
       },
@@ -318,13 +348,15 @@
         "narration": "Temperature varied, ice quality and size mattered, and food still required careful handling.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Temperature varied, ice quality and size mattered, and food still required careful handling. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A homemaker inspects food stored in an icebox and handles it carefully, suggesting that cooling did not eliminate the need for sensible food storage. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Modest American kitchen, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "icebox",
+            "covered food dishes",
+            "milk bottle",
+            "storage crock"
           ]
         }
       },
@@ -332,13 +364,15 @@
         "narration": "Families learned where to place different items and how quickly to use them.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Families learned where to place different items and how quickly to use them. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A homemaker places a milk bottle in the coolest part of the icebox and arranges other provisions on shelves, illustrating learned household routines. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern American kitchen, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "milk bottle",
+            "covered bowl",
+            "vegetables",
+            "icebox shelves"
           ]
         }
       },
@@ -346,13 +380,14 @@
         "narration": "A block of ice was therefore both a household resource and a daily reminder that preservation depended on human labor.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: A block of ice was therefore both a household resource and a daily reminder that preservation depended on human labor. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. An iceman delivers a block while a resident opens the icebox inside; frame the worker and household appliance together to show the human labor behind food preservation. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Rear doorway and kitchen of a Boston home, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice tongs",
+            "ice block",
+            "wooden icebox"
           ]
         }
       },
@@ -361,12 +396,14 @@
         "camera": "zoom_in",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The business itself was changing. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A period ledger, delivery route book, and ice merchant's office desk suggest a business entering a new phase; keep the image grounded in everyday commercial administration rather than a modern office. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "Northeastern American ice merchant's office, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "handwritten ledger with indistinct writing",
+            "paper delivery records",
+            "wooden desk",
+            "ink bottle"
           ]
         }
       },
@@ -374,13 +411,15 @@
         "narration": "Natural ice harvesting had grown into a major commercial operation, while manufactured ice and improved refrigeration technologies gradually altered the supply chain.",
         "camera": "pan_left",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Natural ice harvesting had grown into a major commercial operation, while manufactured ice and improved refrigeration technologies gradually altered the supply chain. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. Show an expanding commercial ice operation with workers handling harvested ice at a storage facility while manufactured ice production is suggested by an adjacent industrial plant; keep the equipment period-appropriate. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern United States, early twentieth century.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice storage building",
+            "stacked ice",
+            "industrial steam pipes",
+            "freight wagon"
           ]
         }
       },
@@ -389,12 +428,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Early electric refrigerators existed, but they were expensive and not immediately available to every household. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. An early electric household refrigerator is displayed in a late-1920s appliance showroom, with its substantial cabinet and period electrical fittings visible; avoid modern styling. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "American appliance showroom, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "early electric refrigerator",
+            "price placard with no legible text",
+            "period cabinetry"
           ]
         }
       },
@@ -403,12 +443,13 @@
         "camera": "pan_right",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: For years, the icebox and the iceman remained familiar features of American life, even as new appliances began appearing in stores. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. A shopkeeper demonstrates an early electric refrigerator to a well-dressed couple while an older icebox remains visible nearby, showing that the two systems coexisted. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "American appliance store, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "early electric refrigerator",
+            "wooden icebox",
+            "period clothing"
           ]
         }
       },
@@ -417,12 +458,13 @@
         "camera": "pan_up",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The transition did not happen in one dramatic moment. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. A quiet residential street shows an ice wagon passing homes while a shop window displays an early refrigerator; communicate gradual change rather than a sudden replacement. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern American city, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "horse-drawn ice wagon",
+            "period storefront",
+            "early refrigerator display"
           ]
         }
       },
@@ -431,12 +473,13 @@
         "camera": "pan_down",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: It unfolded unevenly, shaped by household income, access to electricity, local climate, and the availability of reliable service. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A row of modest homes with different household circumstances—some with an ice wagon outside, another with an early refrigerator visible through a shop window—suggests an uneven transition without turning the image into a diagram. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "Northeastern American neighborhood, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice wagon",
+            "modest homes",
+            "period storefront"
           ]
         }
       },
@@ -444,13 +487,14 @@
         "narration": "Some families continued to depend on delivered ice while others adopted mechanical refrigeration.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Some families continued to depend on delivered ice while others adopted mechanical refrigeration. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A deliveryman brings ice to one household while, farther along the same street, an appliance is being delivered to another; portray differing adoption paths in one believable neighborhood. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "American city residential street, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice block",
+            "horse-drawn wagon",
+            "early electric refrigerator being carried"
           ]
         }
       },
@@ -459,12 +503,14 @@
         "camera": "pan_left",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The old system required a network of workers and regular deliveries; the newer appliance moved much of that work into the home. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. A final ice delivery takes place outside one home while another household member uses an early electric refrigerator inside a neighboring home; emphasize coexistence during the transition. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern American neighborhood, late 1920s.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice tongs",
+            "ice block",
+            "early electric refrigerator",
+            "brick houses"
           ]
         }
       },
@@ -473,12 +519,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: Today, opening a refrigerator is an almost unconscious gesture. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
+          "action": "Photorealistic documentary-style historical reconstruction. A modern refrigerator door is shown only as a present-day visual contrast, with no brand or readable labels; use a clean, contemporary kitchen and make the contrast unmistakable. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
           "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "background": "Contemporary American home kitchen.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "plain modern refrigerator",
+            "simple groceries",
+            "no visible brand marks"
           ]
         }
       },
@@ -486,13 +533,15 @@
         "narration": "In the 1920s, cold food arrived through a chain of people, tools, transport, and carefully stored winter ice.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: In the 1920s, cold food arrived through a chain of people, tools, transport, and carefully stored winter ice. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Photorealistic documentary-style historical reconstruction. A carefully composed historical overview shows an iceman, horse-drawn wagon, ice house, and household icebox as connected parts of one supply chain, all within a coherent 1920s-inspired setting. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern United States, early twentieth century, with historically consistent details.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice tongs",
+            "ice block",
+            "horse-drawn wagon",
+            "wooden icebox"
           ]
         }
       },
@@ -501,31 +550,34 @@
         "camera": "pan_up",
         "visual": {
           "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Depict the specific moment described: The iceman’s route reveals how much ordinary domestic comfort once depended on a visible neighborhood service. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Photorealistic documentary-style historical reconstruction. An iceman walks along a residential route with his ice tongs and block while neighbors go about ordinary errands; the street feels familiar and routine, conveying neighborhood infrastructure. Historically plausible materials, clothing, architecture, and tools; natural period lighting; medium or wide framing; no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Boston residential street, circa 1925.",
           "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
+            "ice deliveryman",
+            "ice tongs",
+            "horse-drawn ice wagon",
+            "period pedestrians"
           ]
         }
       }
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 16:9 YouTube documentary thumbnail, photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Main focal subject: The daily delivery system that kept household food cool before electric refrigerators became common. Communicate one instantly readable visual story with a strong silhouette, dramatic but historically plausible lighting, high contrast, uncluttered composition, and a clean negative-space area on the left for later text overlay. Keep all important objects away from that text area. No readable text, letters, logos, or watermarks.",
+      "action": "Professional 16:9 YouTube documentary thumbnail, photorealistic historical reconstruction, Boston circa 1925. One unmistakable focal subject: an ice deliveryman in period work clothes lifting a large clear block of ice with heavy metal tongs beside a horse-drawn ice wagon. Make the ice block and the worker instantly recognizable. Strong dramatic but historically plausible daylight, high contrast, crisp subject separation, uncluttered composition, and clean negative space on the left for later text overlay. Keep the worker and ice block on the right half. No readable text, letters, logos, or watermarks.",
       "expression": "focused",
-      "background": "Boston and other northeastern American cities, 1920s",
+      "background": "Boston residential street, circa 1925, with historically accurate brick buildings and horse-drawn ice wagon.",
       "objects": [
-        "one unmistakable historical focal object",
-        "period-accurate environmental details"
+        "large clear ice block",
+        "heavy metal ice tongs",
+        "horse-drawn ice wagon"
       ]
     }
   },
   "short": {
     "title": "The American Ice Deliveryman #Shorts",
     "narration": "Before refrigerators, a block of ice arrived at the kitchen door. The iceman's route connected frozen ponds, insulated ice houses, city streets, and family iceboxes. Every delivery helped preserve milk, meat, and leftovers—but the ice melted, and someone had to empty the drip pan. Discover the surprisingly complex system behind an ordinary cold kitchen. The block itself was temporary, but the delivery network made cold storage a dependable part of city life.",
-    "description": "A short historical look at the daily delivery system that kept household food cool before electric refrigerators became common. Watch the full documentary for the complete story.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian: Keeping your food cool: https://americanhistory.si.edu/explore/stories/keeping-your-food-cool-ice-harvesting-electric-refrigeration\nNational Museum of American History: Before the refrigerator got its hum: https://americanhistory.si.edu/explore/exhibitions/object-project/online/refrigerators/ice-tongs",
+    "description": "A quick look at the ice delivery system that kept American kitchens cool before electric refrigerators became common. Watch the full documentary to follow the journey from winter ice harvesting to the household icebox.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian: Keeping Your Food Cool — https://americanhistory.si.edu/explore/stories/keeping-your-food-cool-ice-harvesting-electric-refrigeration\nNational Museum of American History: Ice Tongs — https://americanhistory.si.edu/explore/exhibitions/object-project/online/refrigerators/ice-tongs",
     "tags": [
       "historical America",
       "history shorts",
@@ -538,12 +590,13 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Visualize this exact idea: Before refrigerators, a block of ice arrived at the kitchen door. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Vertical 9:16 photorealistic historical reconstruction. Vertical composition: an open wooden icebox at a modest home's back door as a large block of ice is being placed in its upper compartment; make the block and icebox immediately recognizable. One clear focal action, historically accurate clothing and objects, natural cinematic lighting, no modern objects, readable text, logos, or watermarks.",
+          "expression": "neutral",
+          "background": "Boston home kitchen, circa 1925.",
           "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
+            "ice block",
+            "wooden icebox",
+            "metal ice tongs"
           ]
         }
       },
@@ -552,12 +605,13 @@
         "camera": "pan_right",
         "visual": {
           "character": "people",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Visualize this exact idea: The iceman's route connected frozen ponds, insulated ice houses, city streets, and family iceboxes. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Vertical 9:16 photorealistic historical reconstruction. Vertical street-level view of an iceman beside a horse-drawn wagon, with the route visually connecting the ice wagon and a home icebox through the doorway. One clear focal action, historically accurate clothing and objects, natural cinematic lighting, no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Boston residential street, circa 1925.",
           "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
+            "ice wagon",
+            "ice block",
+            "wooden icebox"
           ]
         }
       },
@@ -566,12 +620,14 @@
         "camera": "pan_up",
         "visual": {
           "character": "people",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Visualize this exact idea: Every delivery helped preserve milk, meat, and leftovers—but the ice melted, and someone had to empty the drip pan. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "action": "Vertical 9:16 photorealistic historical reconstruction. Vertical view of a household member removing a drip pan beneath an icebox while the ice compartment remains visible above; show the practical inconvenience clearly. One clear focal action, historically accurate clothing and objects, natural cinematic lighting, no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "American kitchen, circa 1925.",
           "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
+            "drip pan",
+            "meltwater",
+            "icebox",
+            "period sink"
           ]
         }
       },
@@ -579,25 +635,27 @@
         "narration": "Discover the surprisingly complex system behind an ordinary cold kitchen. The block itself was temporary, but the delivery network made cold storage a dependable part of city life.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. Visualize this exact idea: Discover the surprisingly complex system behind an ordinary cold kitchen. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Boston and other northeastern American cities, 1920s",
+          "character": "people",
+          "action": "Vertical 9:16 photorealistic historical reconstruction. Vertical closing image of an iceman continuing along a residential street with his wagon, with ordinary homes and pedestrians framing the route as a neighborhood service. One clear focal action, historically accurate clothing and objects, natural cinematic lighting, no modern objects, readable text, logos, or watermarks.",
+          "expression": "focused",
+          "background": "Northeastern American city, circa 1925.",
           "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
+            "ice deliveryman",
+            "horse-drawn wagon",
+            "ice tongs"
           ]
         }
       }
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 9:16 vertical Short thumbnail, photorealistic historical reconstruction, 1920s, Boston, Massachusetts, and comparable northeastern American cities. One unmistakable central focal subject that communicates The daily delivery system that kept household food cool before electric refrigerators became common. immediately; dramatic historically appropriate lighting, simple background, clean upper or lower negative space for text overlay, no readable text, letters, logos, or watermarks.",
-      "expression": "curious",
-      "background": "Boston and other northeastern American cities, 1920s",
+      "action": "Professional 9:16 vertical YouTube Short thumbnail, photorealistic historical reconstruction, Boston circa 1925. Show one clear focal subject: an ice deliveryman holding a large block of ice with metal tongs at a home doorway. Strong vertical composition, historically accurate work clothes and wooden icebox visible in the background, dramatic natural light, uncluttered upper area for later text overlay. No readable text, letters, logos, or watermarks.",
+      "expression": "focused",
+      "background": "Boston home entrance, circa 1925.",
       "objects": [
-        "one central period-accurate object",
-        "historically appropriate background details"
+        "large clear ice block",
+        "metal ice tongs",
+        "wooden icebox"
       ]
     }
   }
