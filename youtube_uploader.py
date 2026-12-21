@@ -11,11 +11,12 @@ from common import load_json, save_json
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
-# FASHION CHANNEL DISCLAIMER
+# HISTORICAL AMERICA CHANNEL DISCLAIMER
 DISCLAIMER = (
     "Disclaimer: This video is for educational and informational purposes only. "
-    "The visual images are AI-generated illustrations and are not photographs of "
-    "real individuals. Always check official brand size guides and local consumer guidance."
+    "The visual images are AI-generated historical reconstructions, not genuine "
+    "archival photographs, and are not photographs of real individuals. "
+    "Historical facts are sourced from the references listed above."
 )
 STATE_FILE = Path("output/uploaded.json")
 
@@ -103,7 +104,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "title": make_title(title, is_short),
             "description": make_description(description),
             "tags": make_tags(tags),
-            "categoryId": "26",  # Howto & Style
+            "categoryId": "27",  # Education
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
         },
@@ -111,7 +112,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "privacyStatus": privacy,
             "selfDeclaredMadeForKids": False,
             # YouTube "Altered or synthetic content" disclosure flag.
-            # Required because all scene images are AI-generated.
+            # Required because all scene images are AI-generated historical reconstructions.
             "containsSyntheticMedia": True,
         },
     }
@@ -163,33 +164,33 @@ def main():
     long_video = output_dir / "long_final_video.mp4"
     if "long" not in state and long_video.exists():
         script = read_script(output_dir, "long")
-        title = script.get("title") or f"{topic} — Dress Smart, Spend Less"
+        title = script.get("title") or f"{topic} — Historical America"
 
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#fashion #styletips #capsulewardrobe"
+            hashtags = "#historicalamerica #history #documentary"
 
         # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
-        ai_desc = script.get("description") or f"Practical fashion advice about {topic}. {angle}"
+        ai_desc = script.get("description") or f"A historical documentary about {topic}. {angle}"
         if len(ai_desc) > 4000:
             ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
 
-        # 3. Put HASHTAGS at the TOP, AI description (with AI note + Sources line)
-        #    in the middle, DISCLAIMER at the bottom
+        # 3. HASHTAGS at top, AI description (with AI disclosure + Historical Sources section)
+        #    in the middle, pipeline DISCLAIMER at bottom
         description = (
             f"{hashtags}\n\n"
             + ai_desc
             + f"\n\n{DISCLAIMER}"
         )
 
-        # 4. Combine AI tags with Fashion base tags for backend SEO
+        # 4. Combine AI tags with Historical America base tags for backend SEO
         tags = ai_tags + [
-            "fashion",
-            "style tips",
-            "capsule wardrobe",
-            "personal style",
+            "historical America",
+            "everyday history",
+            "history documentary",
+            "american history",
         ]
 
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
@@ -200,30 +201,30 @@ def main():
     short_video = output_dir / "short_final_video.mp4"
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
-        title = script.get("title") or "Dress smart, spend less: a quick style tip"
+        title = script.get("title") or "A moment from historical America"
 
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#shorts #fashion"
+            hashtags = "#shorts #history"
 
         # 2. Get AI description and CUT IT at 4000 chars
-        ai_desc = script.get("description") or f"A quick styling tip about {topic}. {angle}"
+        ai_desc = script.get("description") or f"A quick historical moment from {topic}. {angle}"
         if len(ai_desc) > 4000:
             ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
 
-        # 3. Put HASHTAGS at the TOP, safe description in middle
+        # 3. HASHTAGS at top, AI description in middle
         description = (
             f"#shorts {hashtags}\n\n"
             + ai_desc
         )
         if state.get("long"):
-            description += f"\n\nFull video: https://youtu.be/{state['long']}"
+            description += f"\n\nFull documentary: https://youtu.be/{state['long']}"
         description += f"\n\n{DISCLAIMER}"
 
-        # 4. Combine AI tags with Fashion base tags
-        tags = ai_tags + ["shorts", "fashion", "style tips"]
+        # 4. Combine AI tags with Historical America base tags
+        tags = ai_tags + ["shorts", "history", "historical America"]
 
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
