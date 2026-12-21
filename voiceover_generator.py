@@ -7,13 +7,14 @@ import edge_tts
 
 from common import clean_for_speech, load_json
 
-# Fixed channel voice: a warm, natural American female. Change with the TTS_VOICE env variable.
-DEFAULT_VOICE = "en-US-AriaNeural"
+# Fixed channel voice: a warm, natural American man.
+# Change it with the TTS_VOICE environment variable in daily.yml if you prefer another.
+DEFAULT_VOICE = "en-US-EricNeural"
 VOICES = [
-    "en-US-AriaNeural",
-    "en-US-MichelleNeural",
-    "en-US-JennyNeural",
-    "en-US-EmmaMultilingualNeural",
+    "en-US-EricNeural",          # warm, rational, calm (default)
+    "en-US-ChristopherNeural",   # mature, authoritative
+    "en-US-GuyNeural",           # brighter, younger
+    "en-US-BrianNeural",         # calm, slightly deeper
 ]
 
 
