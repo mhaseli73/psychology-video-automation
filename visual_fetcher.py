@@ -1,12 +1,13 @@
-"""Generate editorial fashion scene images via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate historical documentary scene images via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
-Style: Editorial fashion photography — realistic, natural light, clean backgrounds,
-full-body or three-quarter body shots. No close-up faces. No minors, no nudity.
+Style: Cinematic historical documentary photography — photorealistic, period-accurate,
+natural lighting, muted film palette. No modern objects. No modern brands.
+No blood, no violence. No extreme close-up faces.
 Cloudflare enforces: prompt length must be <= 2048 characters.
 """
 import base64
@@ -33,25 +34,29 @@ FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 MAX_PROMPT_CHARS = 2000
 
 STYLE_PREFIX = (
-    "Editorial fashion photography, ultra-realistic, natural soft daylight, "
-    "clean minimal background, full-body or three-quarter body shot, 50mm lens, "
-    "high-end magazine style, elegant, stylish, aspirational, "
+    "Cinematic historical documentary photography, photorealistic, "
+    "period-accurate setting, natural available light, 35mm lens, "
+    "muted film color palette, realistic textures, detailed period-appropriate detail, "
+    "authentic historical reconstruction, "
 )
 
 STYLE_SUFFIX = (
-    ", clear fashion focal point, realistic fabric texture, natural skin texture, "
+    ", clear historical focal point, realistic fabric and material texture, "
     "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
+    "no modern objects, no modern clothing, no modern technology, "
+    "no modern brand names, no modern signage, no anachronisms, "
     "no blood, no wounds, no injuries, no gore, no violence, "
-    "no nudity, no lingerie, no swimwear, no minors, no children, no close-up face"
+    "no weapons, no extreme close-up face"
 )
 
 THUMBNAIL_INSTRUCTION = (
-    "Thumbnail: main fashion model on the RIGHT side of the frame, three-quarter body shot, "
-    "attractive confident young adult woman aged 18-30, stylish outfit, "
-    "clean uncluttered background on the LEFT for text, strong contrast, "
-    "natural fashion editorial lighting, no text, no close-up face, "
-    "no nudity, no lingerie, no swimwear, no minors. "
+    "Thumbnail composition: one unmistakable focal subject, "
+    "strong visual hierarchy, high contrast, dramatic historically appropriate lighting, "
+    "clean uncluttered negative-space area for text overlay, "
+    "readable at small size, cinematic 16:9 framing, "
+    "absolutely no readable text, no letters, no logos, no watermarks, "
+    "no blood, no injuries, no weapons, no extreme close-up face. "
 )
 
 
@@ -88,11 +93,23 @@ def _fit_prompt(body: str, suffix: str) -> str:
 
 
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into an editorial fashion image prompt."""
-    character = str(visual.get("character", "fashion_model")).lower()
+    """Convert a scene's visual dict into a historical documentary image prompt."""
+    # Null-safe extraction: if the JSON has "character": null or "expression": null,
+    # fall back to safe defaults instead of producing "None" in the prompt.
+    raw_character = visual.get("character")
+    character = str(raw_character if raw_character is not None else "people").strip().lower()
+
+    raw_expression = visual.get("expression")
+    expression = _short(
+        str(raw_expression if raw_expression is not None else "neutral"), 60
+    )
+
+    raw_background = visual.get("background")
+    background = _short(
+        str(raw_background if raw_background is not None else "plain"), 60
+    )
+
     action = _short(visual.get("action", ""), 380)
-    expression = _short(visual.get("expression", "confident"), 60)
-    background = _short(visual.get("background", "apartment"), 60)
     objects = _as_list(visual.get("objects"))[:6]
 
     parts = [STYLE_PREFIX]
@@ -100,21 +117,18 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
     if for_thumbnail:
         parts.append(THUMBNAIL_INSTRUCTION)
 
-    if character in ("none", "object_only", "no_character"):
+    if character in ("none", "object_only", "no_character", ""):
         if action:
-            parts.append(f"Fashion still-life composition: {action}. ")
+            parts.append(f"Environmental still-life composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
-        subject = action or "standing in a stylish outfit"
-        parts.append(
-            "A beautiful young adult woman aged 18-30, fashion model, natural beauty, "
-            f"well-groomed, confident, elegant, {subject}. "
-        )
+        subject = action or "in a historically accurate scene"
+        parts.append(f"Photorealistic people in period-accurate clothing, {subject}. ")
         parts.append(
             f"Natural {expression} expression. "
-            "Full-body or three-quarter body editorial fashion shot, not a close-up, "
-            "natural skin and fabric texture. "
+            "Medium or wide environmental shot, not an extreme close-up. "
+            "Historically accurate reconstruction. "
         )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
@@ -152,7 +166,7 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
-                time.sleep(2)  # Prevent rapid-fire Cloudflare blocks
+                time.sleep(2)
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
