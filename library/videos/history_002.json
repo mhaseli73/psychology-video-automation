@@ -4,601 +4,234 @@
   "title": "The Mail-Order Revolution: How a Catalog Reached Rural America",
   "theme": "Historical America",
   "topic_angle": "How catalogs, rural mail delivery, rail networks, and parcel post connected farm households to distant merchants.",
-  "style": "A paper-to-parcel journey: begin with a farm family's catalog, move through ordering and warehouse fulfillment, then follow the package back by rail and rural mail route.",
+  "style": "story",
   "thumb_text": "A STORE IN A BOOK",
   "thumb_highlight": "BOOK",
   "long": {
     "title": "The Mail-Order Revolution: How a Catalog Reached Rural America",
     "narration": "For a family living miles from the nearest town, a thick catalog could open a shop that did not exist on the local road. Its pages offered clothing, tools, household goods, furniture, and equipment, all described in print and pictured for customers who could not inspect them in person. By the turn of the twentieth century, mail-order catalogs had become powerful links between rural households and large city businesses. The system grew from a practical problem. Rural customers often faced long journeys to reach stores, and local merchants could not stock every size, model, or specialty item. In 1872, Aaron Montgomery Ward began a successful mail-order business with a single-page catalog. Other companies followed, including Sears, Roebuck and Company, which developed a broad range of goods for customers far beyond Chicago. A catalog was more than an advertisement. It was an organized reference book, with descriptions, illustrations, prices, ordering instructions, and pages that invited comparison. A farm household might consult it at the kitchen table, discuss a purchase, measure a space, check a size, and decide whether the cost justified the order. The book could be revisited over weeks, passed between family members, and marked with notes before anything was purchased. Delivery was the essential challenge. Before rural free delivery, many country residents had to travel into town to collect their mail. The Post Office began experimenting with Rural Free Delivery in 1896, bringing letters and printed matter directly to rural homes. The service expanded access to catalogs and ordering information. A customer no longer needed to make every trip simply to receive the mail that made shopping possible. The next change involved packages. For years, postal rules limited the weight of parcels the Post Office could carry, leaving heavier shipments to private express companies. The adoption of domestic Parcel Post in 1913 changed the possibilities of mail-order commerce. Goods could move through the postal network in a more direct and integrated way. The catalog, the order form, the payment, and the delivered package became parts of one expanding system. In Chicago, the scale of the operation was striking. Large mail-order buildings brought together offices, printing, storage, packing, and shipping. Workers processed orders, located merchandise, wrapped goods, labeled parcels, and moved shipments toward rail connections. A purchase made at a distant kitchen table became a sequence of tasks inside a vast urban workplace. The rural customer saw a package arrive; behind it stood an elaborate commercial organization. The catalog also changed expectations. Rural buyers could compare a wider range of products and learn about goods that were rarely displayed in nearby stores. Clothing, household furnishings, farm supplies, and small machines appeared together in a single publication. Yet ordering by mail involved uncertainty. A customer had to trust the description, estimate the fit or dimensions, wait for delivery, and deal with mistakes or damaged goods without the convenience of an immediate visit to a shop. Mail-order did not erase local stores or make every rural household equally connected. Distance, income, transport links, and postal service still mattered. But it changed the relationship between countryside and city. A remote household could participate in a national marketplace while remaining at home, and a Chicago warehouse could serve customers it would never meet. The catalog's most important innovation was not simply the number of products it displayed. It reorganized distance. A book, a postal route, a railway timetable, and a package could bring the commercial world into a rural household. Long before online shopping, Americans were already learning to buy from a screenless marketplace—one printed page at a time.",
     "description": "How catalogs, rural mail delivery, rail networks, and parcel post connected farm households to distant merchants. This documentary reconstructs the material details of rural united states and chicago mail-order warehouses, 1890–1913 through historically grounded scenes and everyday objects.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nNational Postal Museum: The Growth of the Mail: https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-the-united-states-postal-service/the-growth-of-the-mail\nNational Postal Museum: Catalogs and the Mail Order Industry: https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments/catalogs-and-the-mail-order-industry\nSmithsonian: Let your fingers do the shopping: https://americanhistory.si.edu/explore/exhibitions/object-project/online/ready-wear/catalogs\nThe Henry Ford: Rural America Shops by Mail: https://www.thehenryford.org/collections/explore/articles/rural-america-shops-by-mail",
-    "tags": [
-      "historical America",
-      "everyday American history",
-      "American daily life",
-      "social history",
-      "history documentary"
-    ],
+    "tags": ["historical America", "everyday American history", "American daily life", "social history", "history documentary"],
     "target_seconds": 300,
     "scenes": [
       {
         "narration": "For a family living miles from the nearest town, a thick catalog could open a shop that did not exist on the local road.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: For a family living miles from the nearest town, a thick catalog could open a shop that did not exist on the local road. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "For a family living miles from the nearest town, a thick catalog could open a shop that did not exist on the local road.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Its pages offered clothing, tools, household goods, furniture, and equipment, all described in print and pictured for customers who could not inspect them in person.",
         "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Its pages offered clothing, tools, household goods, furniture, and equipment, all described in print and pictured for customers who could not inspect them in person. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "Its pages offered clothing, tools, household goods, furniture, and equipment, all described in print and pictured for customers who could not inspect them in person.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "By the turn of the twentieth century, mail-order catalogs had become powerful links between rural households and large city businesses.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: By the turn of the twentieth century, mail-order catalogs had become powerful links between rural households and large city businesses. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "By the turn of the twentieth century, mail-order catalogs had become powerful links between rural households and large city businesses.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "The system grew from a practical problem. Rural customers often faced long journeys to reach stores, and local merchants could not stock every size, model, or specialty item.",
         "camera": "pan_right",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The system grew from a practical problem. Rural customers often faced long journeys to reach stores, and local merchants could not stock every size, model, or specialty item. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "The system grew from a practical problem. Rural customers often faced long journeys to reach stores, and local merchants could not stock every size, model, or specialty item.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "In 1872, Aaron Montgomery Ward began a successful mail-order business with a single-page catalog. Other companies followed, including Sears, Roebuck and Company, which developed a broad range of goods for customers far beyond Chicago.",
         "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: In 1872, Aaron Montgomery Ward began a successful mail-order business with a single-page catalog. Other companies followed, including Sears, Roebuck and Company, which developed a broad range of goods for customers far beyond Chicago. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "In 1872, Aaron Montgomery Ward began a successful mail-order business with a single-page catalog. Other companies followed, including Sears, Roebuck and Company, which developed a broad range of goods for customers far beyond Chicago.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "A catalog was more than an advertisement. It was an organized reference book, with descriptions, illustrations, prices, ordering instructions, and pages that invited comparison.",
         "camera": "pan_down",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A catalog was more than an advertisement. It was an organized reference book, with descriptions, illustrations, prices, ordering instructions, and pages that invited comparison. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "A catalog was more than an advertisement. It was an organized reference book, with descriptions, illustrations, prices, ordering instructions, and pages that invited comparison.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "A farm household might consult it at the kitchen table, discuss a purchase, measure a space, check a size, and decide whether the cost justified the order.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A farm household might consult it at the kitchen table, discuss a purchase, measure a space, check a size, and decide whether the cost justified the order. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "A farm household might consult it at the kitchen table, discuss a purchase, measure a space, check a size, and decide whether the cost justified the order.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["kitchen_table", "mail_order_catalog", "farmhouse_window"]}
       },
       {
         "narration": "The book could be revisited over weeks, passed between family members, and marked with notes before anything was purchased.",
         "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The book could be revisited over weeks, passed between family members, and marked with notes before anything was purchased. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "The book could be revisited over weeks, passed between family members, and marked with notes before anything was purchased.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Delivery was the essential challenge. Before rural free delivery, many country residents had to travel into town to collect their mail.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Delivery was the essential challenge. Before rural free delivery, many country residents had to travel into town to collect their mail. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Delivery was the essential challenge. Before rural free delivery, many country residents had to travel into town to collect their mail.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "The Post Office began experimenting with Rural Free Delivery in 1896, bringing letters and printed matter directly to rural homes.",
         "camera": "pan_right",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The Post Office began experimenting with Rural Free Delivery in 1896, bringing letters and printed matter directly to rural homes. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "The Post Office began experimenting with Rural Free Delivery in 1896, bringing letters and printed matter directly to rural homes.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "The service expanded access to catalogs and ordering information.",
         "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The service expanded access to catalogs and ordering information. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "The service expanded access to catalogs and ordering information.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "A customer no longer needed to make every trip simply to receive the mail that made shopping possible.",
         "camera": "pan_down",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A customer no longer needed to make every trip simply to receive the mail that made shopping possible. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "A customer no longer needed to make every trip simply to receive the mail that made shopping possible.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "The next change involved packages.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The next change involved packages. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "The next change involved packages.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["wrapped_parcel", "mail_bag", "order_form"]}
       },
       {
         "narration": "For years, postal rules limited the weight of parcels the Post Office could carry, leaving heavier shipments to private express companies.",
         "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: For years, postal rules limited the weight of parcels the Post Office could carry, leaving heavier shipments to private express companies. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "For years, postal rules limited the weight of parcels the Post Office could carry, leaving heavier shipments to private express companies.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "The adoption of domestic Parcel Post in 1913 changed the possibilities of mail-order commerce.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The adoption of domestic Parcel Post in 1913 changed the possibilities of mail-order commerce. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "The adoption of domestic Parcel Post in 1913 changed the possibilities of mail-order commerce.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["wrapped_parcel", "mail_bag", "order_form"]}
       },
       {
         "narration": "Goods could move through the postal network in a more direct and integrated way.",
         "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Goods could move through the postal network in a more direct and integrated way. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Goods could move through the postal network in a more direct and integrated way.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "The catalog, the order form, the payment, and the delivered package became parts of one expanding system.",
         "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The catalog, the order form, the payment, and the delivered package became parts of one expanding system. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "The catalog, the order form, the payment, and the delivered package became parts of one expanding system.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "In Chicago, the scale of the operation was striking.",
         "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: In Chicago, the scale of the operation was striking. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "In Chicago, the scale of the operation was striking.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["warehouse_workers", "parcels", "packing_table"]}
       },
       {
         "narration": "Large mail-order buildings brought together offices, printing, storage, packing, and shipping.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Large mail-order buildings brought together offices, printing, storage, packing, and shipping. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Large mail-order buildings brought together offices, printing, storage, packing, and shipping.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "Workers processed orders, located merchandise, wrapped goods, labeled parcels, and moved shipments toward rail connections.",
         "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Workers processed orders, located merchandise, wrapped goods, labeled parcels, and moved shipments toward rail connections. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "Workers processed orders, located merchandise, wrapped goods, labeled parcels, and moved shipments toward rail connections.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["wrapped_parcel", "mail_bag", "order_form"]}
       },
       {
         "narration": "A purchase made at a distant kitchen table became a sequence of tasks inside a vast urban workplace.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A purchase made at a distant kitchen table became a sequence of tasks inside a vast urban workplace. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "A purchase made at a distant kitchen table became a sequence of tasks inside a vast urban workplace.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "The rural customer saw a package arrive; behind it stood an elaborate commercial organization.",
         "camera": "pan_right",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The rural customer saw a package arrive; behind it stood an elaborate commercial organization. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "The rural customer saw a package arrive; behind it stood an elaborate commercial organization.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["wrapped_parcel", "mail_bag", "order_form"]}
       },
       {
         "narration": "The catalog also changed expectations.",
         "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The catalog also changed expectations. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "The catalog also changed expectations.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Rural buyers could compare a wider range of products and learn about goods that were rarely displayed in nearby stores.",
         "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Rural buyers could compare a wider range of products and learn about goods that were rarely displayed in nearby stores. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Rural buyers could compare a wider range of products and learn about goods that were rarely displayed in nearby stores.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "Clothing, household furnishings, farm supplies, and small machines appeared together in a single publication.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Clothing, household furnishings, farm supplies, and small machines appeared together in a single publication. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Clothing, household furnishings, farm supplies, and small machines appeared together in a single publication.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["kitchen_table", "mail_order_catalog", "farmhouse_window"]}
       },
       {
         "narration": "Yet ordering by mail involved uncertainty.",
         "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Yet ordering by mail involved uncertainty. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Yet ordering by mail involved uncertainty.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "A customer had to trust the description, estimate the fit or dimensions, wait for delivery, and deal with mistakes or damaged goods without the convenience of an immediate visit to a shop.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A customer had to trust the description, estimate the fit or dimensions, wait for delivery, and deal with mistakes or damaged goods without the convenience of an immediate visit to a shop. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "A customer had to trust the description, estimate the fit or dimensions, wait for delivery, and deal with mistakes or damaged goods without the convenience of an immediate visit to a shop.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "Mail-order did not erase local stores or make every rural household equally connected.",
         "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Mail-order did not erase local stores or make every rural household equally connected. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Mail-order did not erase local stores or make every rural household equally connected.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "Distance, income, transport links, and postal service still mattered.",
         "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Distance, income, transport links, and postal service still mattered. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Distance, income, transport links, and postal service still mattered.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "But it changed the relationship between countryside and city.",
         "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: But it changed the relationship between countryside and city. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "But it changed the relationship between countryside and city.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "A remote household could participate in a national marketplace while remaining at home, and a Chicago warehouse could serve customers it would never meet.",
         "camera": "zoom_in",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A remote household could participate in a national marketplace while remaining at home, and a Chicago warehouse could serve customers it would never meet. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "people", "action": "A remote household could participate in a national marketplace while remaining at home, and a Chicago warehouse could serve customers it would never meet.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["warehouse_workers", "parcels", "packing_table"]}
       },
       {
         "narration": "The catalog's most important innovation was not simply the number of products it displayed.",
         "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: The catalog's most important innovation was not simply the number of products it displayed. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "The catalog's most important innovation was not simply the number of products it displayed.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "It reorganized distance.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: It reorganized distance. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "It reorganized distance.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       },
       {
         "narration": "A book, a postal route, a railway timetable, and a package could bring the commercial world into a rural household.",
         "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: A book, a postal route, a railway timetable, and a package could bring the commercial world into a rural household. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "A book, a postal route, a railway timetable, and a package could bring the commercial world into a rural household.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Long before online shopping, Americans were already learning to buy from a screenless marketplace—one printed page at a time.",
         "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Depict the specific moment described: Long before online shopping, Americans were already learning to buy from a screenless marketplace—one printed page at a time. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
+        "visual": {"character": "none", "action": "Long before online shopping, Americans were already learning to buy from a screenless marketplace—one printed page at a time.", "expression": "neutral", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "wrapped_parcel"]}
       }
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 16:9 YouTube documentary thumbnail, photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Main focal subject: How catalogs, rural mail delivery, rail networks, and parcel post connected farm households to distant merchants. Communicate one instantly readable visual story with a strong silhouette, dramatic but historically plausible lighting, high contrast, uncluttered composition, and a clean negative-space area on the right for later text overlay. Keep all important objects away from that text area. No readable text, letters, logos, or watermarks.",
+      "action": "Warm historical scene: a rural family at a wooden kitchen table with a thick mail-order catalog, a paper order form, and a wrapped parcel; a farmhouse window and snow outside; open uncluttered negative space on the RIGHT side for text overlay; no readable text, no logos, no watermarks, no blood, no injuries.",
       "expression": "focused",
-      "background": "Rural United States and Chicago mail-order warehouses, 1890–1913",
-      "objects": [
-        "one unmistakable historical focal object",
-        "period-accurate environmental details"
-      ]
+      "background": "Rural United States and Chicago, 1890-1913",
+      "objects": ["mail_order_catalog", "order_form", "kitchen_table"]
     }
   },
   "short": {
-    "title": "The Mail-Order Revolution #Shorts",
+    "title": "The Mail-Order Revolution",
     "narration": "A rural family could shop from a book without traveling to town. Mail-order catalogs brought clothing, tools, furniture, and farm goods to the kitchen table. Rural Free Delivery and Parcel Post helped turn those printed pages into real packages. Long before online shopping, a catalog connected distant buyers to a national marketplace. The system depended on printed information, postal workers, railways, warehouse labor, and a buyer willing to wait.",
     "description": "A short historical look at how catalogs, rural mail delivery, rail networks, and parcel post connected farm households to distant merchants. Watch the full documentary for the complete story.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nNational Postal Museum: The Growth of the Mail: https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-the-united-states-postal-service/the-growth-of-the-mail\nNational Postal Museum: Catalogs and the Mail Order Industry: https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments/catalogs-and-the-mail-order-industry",
-    "tags": [
-      "historical America",
-      "history shorts",
-      "everyday history"
-    ],
+    "tags": ["historical America", "history shorts", "everyday history"],
     "target_seconds": 30,
     "scenes": [
       {
         "narration": "A rural family could shop from a book without traveling to town.",
         "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Visualize this exact idea: A rural family could shop from a book without traveling to town. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
+        "visual": {"character": "people", "action": "A rural family could shop from a book without traveling to town.", "expression": "curious", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Mail-order catalogs brought clothing, tools, furniture, and farm goods to the kitchen table.",
         "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Visualize this exact idea: Mail-order catalogs brought clothing, tools, furniture, and farm goods to the kitchen table. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
+        "visual": {"character": "none", "action": "Mail-order catalogs brought clothing, tools, furniture, and farm goods to the kitchen table.", "expression": "curious", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       },
       {
         "narration": "Rural Free Delivery and Parcel Post helped turn those printed pages into real packages.",
         "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Visualize this exact idea: Rural Free Delivery and Parcel Post helped turn those printed pages into real packages. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
+        "visual": {"character": "people", "action": "Rural Free Delivery and Parcel Post helped turn those printed pages into real packages.", "expression": "curious", "background": "Rural United States and Chicago, 1890-1913", "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]}
       },
       {
         "narration": "Long before online shopping, a catalog connected distant buyers to a national marketplace. The system depended on printed information, postal workers, railways, warehouse labor, and a buyer willing to wait.",
         "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. Visualize this exact idea: Long before online shopping, a catalog connected distant buyers to a national marketplace. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate Rural United States and Chicago mail-order warehouses, 1890–1913",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
+        "visual": {"character": "none", "action": "Long before online shopping, a catalog connected distant buyers to a national marketplace.", "expression": "curious", "background": "Rural United States and Chicago, 1890-1913", "objects": ["mail_order_catalog", "order_form", "kitchen_table"]}
       }
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 9:16 vertical Short thumbnail, photorealistic historical reconstruction, 1890–1913, Rural communities across the United States and Chicago, Illinois. One unmistakable central focal subject that communicates How catalogs, rural mail delivery, rail networks, and parcel post connected farm households to distant merchants. immediately; dramatic historically appropriate lighting, simple background, clean upper or lower negative space for text overlay, no readable text, letters, logos, or watermarks.",
+      "action": "Warm historical scene: a rural family at a wooden kitchen table with a thick mail-order catalog, a paper order form, and a wrapped parcel; a farmhouse window and snow outside; open uncluttered negative space on the RIGHT side for text overlay; no readable text, no logos, no watermarks, no blood, no injuries.",
       "expression": "curious",
-      "background": "Rural United States and Chicago mail-order warehouses, 1890–1913",
-      "objects": [
-        "one central period-accurate object",
-        "historically appropriate background details"
-      ]
+      "background": "Rural United States and Chicago, 1890-1913",
+      "objects": ["rural_mailbox", "mail_carrier", "mail_bag"]
     }
   }
 }
