@@ -4,601 +4,78 @@
   "title": "The Night Radio Entered American Homes",
   "theme": "Historical America",
   "topic_angle": "The rapid adoption of broadcast radio and the new household experience of listening to distant voices and performances.",
-  "style": "A sound-led technology story: begin with static and tuning, move from public listening spaces to the living room, and explore how broadcasting created shared national moments.",
+  "style": "story",
   "thumb_text": "A VOICE IN THE ROOM",
   "thumb_highlight": "VOICE",
   "long": {
     "title": "The Night Radio Entered American Homes",
     "narration": "At first, a radio receiver could seem like a mysterious box that turned distant electrical signals into sound. In the early 1920s, radio moved rapidly from the world of experimenters and enthusiasts into shops and homes across the United States. For families who acquired a receiver, the living room became a place where voices, music, news, and entertainment could arrive from far beyond the neighborhood. Broadcasting did not begin with a fully formed national system. On November 2, 1920, Pittsburgh station KDKA transmitted election returns in a broadcast widely recognized as an early professional radio program. At that point, only a limited number of people owned receiving equipment. The audience was small, but the idea was powerful: a station could send sound through the air to listeners who were not gathered in the same room. Interest grew quickly. People visited department stores and electrical supply shops to see receivers and hear demonstrations. Radio sets varied in design and complexity, and early listeners had to learn how to tune them. Headphones were common in early listening arrangements, and static or interference could make reception difficult. Hearing a distant station clearly could require patience, adjustment, and a little luck. The change was striking because radio altered the experience of distance. A concert, speech, sporting event, or news report could be heard at home rather than only at a public venue or through printed reports. Listeners could follow programs as they happened, and families might gather around the receiver for a shared evening activity. The machine became both a piece of technology and a new focus of domestic attention. By 1922, a million homes were tuning in, according to Smithsonian educational material, while hundreds of stations were operating around the country. The numbers suggest how quickly radio moved beyond a small hobby. Manufacturers, retailers, broadcasters, and listeners all helped build the new medium. The receiver became a consumer product, and programming became a reason to buy one. Radio also changed the relationship between the home and public culture. A family could hear performers and announcers without traveling to a theater or concert hall. Shops used demonstrations to attract customers, and newspapers printed program information. The schedule of broadcasts began to influence household routines. A particular program could become an appointment, something people planned to hear rather than merely encountering by chance. The technology was not equally available to every household. Receivers cost money, reception varied by location, and the quality of equipment differed. Some people listened in stores or other public spaces before owning a set. Early radio should not be imagined as a universal household possession appearing overnight. Its spread was rapid, but uneven. The 1920s radio boom also created a new kind of audience. Listeners in different towns could hear the same broadcast, creating a shared experience across distance. The sound might be imperfect, interrupted by static, or difficult to tune, but the basic possibility was extraordinary. A voice could enter a home without a visitor crossing the doorstep. Today, audio arrives through devices that are smaller and more portable. In the 1920s, receiving a broadcast often required a conspicuous machine, careful tuning, and a family willing to gather around it. Radio made the outside world audible inside the home, changing not only entertainment but the ordinary meaning of being together in a room.",
     "description": "The rapid adoption of broadcast radio and the new household experience of listening to distant voices and performances. This documentary reconstructs the material details of united states, 1920–1929 through historically grounded scenes and everyday objects.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian Education: Hello, America — Radio Broadcast in the Years Before Television: https://www.smithsonianeducation.org/educators/lesson_plans/radio/ATZ_HelloAmerica_Fall1986.pdf",
-    "tags": [
-      "historical America",
-      "everyday American history",
-      "American daily life",
-      "social history",
-      "history documentary"
-    ],
+    "tags": ["historical America", "everyday American history", "American daily life", "social history", "history documentary"],
     "target_seconds": 300,
     "scenes": [
-      {
-        "narration": "At first, a radio receiver could seem like a mysterious box that turned distant electrical signals into sound.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: At first, a radio receiver could seem like a mysterious box that turned distant electrical signals into sound. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "In the early 1920s, radio moved rapidly from the world of experimenters and enthusiasts into shops and homes across the United States.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: In the early 1920s, radio moved rapidly from the world of experimenters and enthusiasts into shops and homes across the United States. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "For families who acquired a receiver, the living room became a place where voices, music, news, and entertainment could arrive from far beyond the neighborhood.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: For families who acquired a receiver, the living room became a place where voices, music, news, and entertainment could arrive from far beyond the neighborhood. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Broadcasting did not begin with a fully formed national system. On November 2, 1920, Pittsburgh station KDKA transmitted election returns in a broadcast widely recognized as an early professional radio program.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Broadcasting did not begin with a fully formed national system. On November 2, 1920, Pittsburgh station KDKA transmitted election returns in a broadcast widely recognized as an early professional radio program. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "At that point, only a limited number of people owned receiving equipment. The audience was small, but the idea was powerful: a station could send sound through the air to listeners who were not gathered in the same room.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: At that point, only a limited number of people owned receiving equipment. The audience was small, but the idea was powerful: a station could send sound through the air to listeners who were not gathered in the same room. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Interest grew quickly.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Interest grew quickly. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "People visited department stores and electrical supply shops to see receivers and hear demonstrations.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: People visited department stores and electrical supply shops to see receivers and hear demonstrations. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Radio sets varied in design and complexity, and early listeners had to learn how to tune them.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Radio sets varied in design and complexity, and early listeners had to learn how to tune them. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Headphones were common in early listening arrangements, and static or interference could make reception difficult.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Headphones were common in early listening arrangements, and static or interference could make reception difficult. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Hearing a distant station clearly could require patience, adjustment, and a little luck.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Hearing a distant station clearly could require patience, adjustment, and a little luck. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The change was striking because radio altered the experience of distance.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The change was striking because radio altered the experience of distance. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "A concert, speech, sporting event, or news report could be heard at home rather than only at a public venue or through printed reports.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: A concert, speech, sporting event, or news report could be heard at home rather than only at a public venue or through printed reports. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Listeners could follow programs as they happened, and families might gather around the receiver for a shared evening activity.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Listeners could follow programs as they happened, and families might gather around the receiver for a shared evening activity. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The machine became both a piece of technology and a new focus of domestic attention.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The machine became both a piece of technology and a new focus of domestic attention. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "By 1922, a million homes were tuning in, according to Smithsonian educational material, while hundreds of stations were operating around the country.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: By 1922, a million homes were tuning in, according to Smithsonian educational material, while hundreds of stations were operating around the country. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The numbers suggest how quickly radio moved beyond a small hobby.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The numbers suggest how quickly radio moved beyond a small hobby. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Manufacturers, retailers, broadcasters, and listeners all helped build the new medium.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Manufacturers, retailers, broadcasters, and listeners all helped build the new medium. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The receiver became a consumer product, and programming became a reason to buy one.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The receiver became a consumer product, and programming became a reason to buy one. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Radio also changed the relationship between the home and public culture.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Radio also changed the relationship between the home and public culture. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "A family could hear performers and announcers without traveling to a theater or concert hall.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: A family could hear performers and announcers without traveling to a theater or concert hall. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Shops used demonstrations to attract customers, and newspapers printed program information.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Shops used demonstrations to attract customers, and newspapers printed program information. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The schedule of broadcasts began to influence household routines.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The schedule of broadcasts began to influence household routines. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "A particular program could become an appointment, something people planned to hear rather than merely encountering by chance.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: A particular program could become an appointment, something people planned to hear rather than merely encountering by chance. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The technology was not equally available to every household.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The technology was not equally available to every household. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Receivers cost money, reception varied by location, and the quality of equipment differed.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Receivers cost money, reception varied by location, and the quality of equipment differed. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Some people listened in stores or other public spaces before owning a set.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Some people listened in stores or other public spaces before owning a set. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Early radio should not be imagined as a universal household possession appearing overnight.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Early radio should not be imagined as a universal household possession appearing overnight. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Its spread was rapid, but uneven.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Its spread was rapid, but uneven. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The 1920s radio boom also created a new kind of audience.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The 1920s radio boom also created a new kind of audience. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Listeners in different towns could hear the same broadcast, creating a shared experience across distance.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Listeners in different towns could hear the same broadcast, creating a shared experience across distance. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "The sound might be imperfect, interrupted by static, or difficult to tune, but the basic possibility was extraordinary.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: The sound might be imperfect, interrupted by static, or difficult to tune, but the basic possibility was extraordinary. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "A voice could enter a home without a visitor crossing the doorstep.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: A voice could enter a home without a visitor crossing the doorstep. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Today, audio arrives through devices that are smaller and more portable.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "none",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Today, audio arrives through devices that are smaller and more portable. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "In the 1920s, receiving a broadcast often required a conspicuous machine, careful tuning, and a family willing to gather around it.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: In the 1920s, receiving a broadcast often required a conspicuous machine, careful tuning, and a family willing to gather around it. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      },
-      {
-        "narration": "Radio made the outside world audible inside the home, changing not only entertainment but the ordinary meaning of being together in a room.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "people",
-          "action": "Photorealistic cinematic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Depict the specific moment described: Radio made the outside world audible inside the home, changing not only entertainment but the ordinary meaning of being together in a room. Historically accurate clothing, architecture, tools, transport, materials, and technology for this setting; natural period-appropriate lighting, documentary realism, carefully researched material details, medium or wide environmental framing, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "neutral",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "period-appropriate tools and furnishings",
-            "historically accurate transport or household equipment"
-          ]
-        }
-      }
+      {"narration": "At first, a radio receiver could seem like a mysterious box that turned distant electrical signals into sound.", "camera": "zoom_in", "visual": {"character": "none", "action": "At first, a radio receiver could seem like a mysterious box that turned distant electrical signals into sound.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "table"]}},
+      {"narration": "In the early 1920s, radio moved rapidly from the world of experimenters and enthusiasts into shops and homes across the United States.", "camera": "pan_left", "visual": {"character": "people", "action": "In the early 1920s, radio moved rapidly from the world of experimenters and enthusiasts into shops and homes across the United States.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "storefront", "living_room"]}},
+      {"narration": "For families who acquired a receiver, the living room became a place where voices, music, news, and entertainment could arrive from far beyond the neighborhood.", "camera": "zoom_out", "visual": {"character": "people", "action": "For families who acquired a receiver, the living room became a place where voices, music, news, and entertainment could arrive from far beyond the neighborhood.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room_furniture", "family"]}},
+      {"narration": "Broadcasting did not begin with a fully formed national system. On November 2, 1920, Pittsburgh station KDKA transmitted election returns in a broadcast widely recognized as an early professional radio program.", "camera": "pan_right", "visual": {"character": "none", "action": "Broadcasting did not begin with a fully formed national system. On November 2, 1920, Pittsburgh station KDKA transmitted election returns in a broadcast widely recognized as an early professional radio program.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_transmitter", "radio_station", "microphone"]}},
+      {"narration": "At that point, only a limited number of people owned receiving equipment. The audience was small, but the idea was powerful: a station could send sound through the air to listeners who were not gathered in the same room.", "camera": "pan_up", "visual": {"character": "people", "action": "At that point, only a limited number of people owned receiving equipment. The audience was small, but the idea was powerful: a station could send sound through the air to listeners who were not gathered in the same room.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "headphones"]}},
+      {"narration": "Interest grew quickly.", "camera": "pan_down", "visual": {"character": "none", "action": "Interest grew quickly.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "storefront"]}},
+      {"narration": "People visited department stores and electrical supply shops to see receivers and hear demonstrations.", "camera": "zoom_in", "visual": {"character": "people", "action": "People visited department stores and electrical supply shops to see receivers and hear demonstrations.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["department_store", "radio_receiver", "storefront"]}},
+      {"narration": "Radio sets varied in design and complexity, and early listeners had to learn how to tune them.", "camera": "pan_left", "visual": {"character": "people", "action": "Radio sets varied in design and complexity, and early listeners had to learn how to tune them.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "tuning_dial"]}},
+      {"narration": "Headphones were common in early listening arrangements, and static or interference could make reception difficult.", "camera": "zoom_out", "visual": {"character": "people", "action": "Headphones were common in early listening arrangements, and static or interference could make reception difficult.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["headphones", "radio_receiver"]}},
+      {"narration": "Hearing a distant station clearly could require patience, adjustment, and a little luck.", "camera": "pan_right", "visual": {"character": "people", "action": "Hearing a distant station clearly could require patience, adjustment, and a little luck.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "tuning_dial", "headphones"]}},
+      {"narration": "The change was striking because radio altered the experience of distance.", "camera": "pan_up", "visual": {"character": "none", "action": "The change was striking because radio altered the experience of distance.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room"]}},
+      {"narration": "A concert, speech, sporting event, or news report could be heard at home rather than only at a public venue or through printed reports.", "camera": "pan_down", "visual": {"character": "none", "action": "A concert, speech, sporting event, or news report could be heard at home rather than only at a public venue or through printed reports.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room_furniture"]}},
+      {"narration": "Listeners could follow programs as they happened, and families might gather around the receiver for a shared evening activity.", "camera": "zoom_in", "visual": {"character": "people", "action": "Listeners could follow programs as they happened, and families might gather around the receiver for a shared evening activity.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family", "living_room_furniture"]}},
+      {"narration": "The machine became both a piece of technology and a new focus of domestic attention.", "camera": "pan_left", "visual": {"character": "none", "action": "The machine became both a piece of technology and a new focus of domestic attention.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "table"]}},
+      {"narration": "By 1922, a million homes were tuning in, according to Smithsonian educational material, while hundreds of stations were operating around the country.", "camera": "zoom_out", "visual": {"character": "none", "action": "By 1922, a million homes were tuning in, according to Smithsonian educational material, while hundreds of stations were operating around the country.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "apartment_building"]}},
+      {"narration": "The numbers suggest how quickly radio moved beyond a small hobby.", "camera": "pan_right", "visual": {"character": "none", "action": "The numbers suggest how quickly radio moved beyond a small hobby.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "storefront"]}},
+      {"narration": "Manufacturers, retailers, broadcasters, and listeners all helped build the new medium.", "camera": "pan_up", "visual": {"character": "people", "action": "Manufacturers, retailers, broadcasters, and listeners all helped build the new medium.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["factory", "radio_receiver", "storefront"]}},
+      {"narration": "The receiver became a consumer product, and programming became a reason to buy one.", "camera": "pan_down", "visual": {"character": "none", "action": "The receiver became a consumer product, and programming became a reason to buy one.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "storefront"]}},
+      {"narration": "Radio also changed the relationship between the home and public culture.", "camera": "zoom_in", "visual": {"character": "none", "action": "Radio also changed the relationship between the home and public culture.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room"]}},
+      {"narration": "A family could hear performers and announcers without traveling to a theater or concert hall.", "camera": "pan_left", "visual": {"character": "people", "action": "A family could hear performers and announcers without traveling to a theater or concert hall.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family", "living_room_furniture"]}},
+      {"narration": "Shops used demonstrations to attract customers, and newspapers printed program information.", "camera": "zoom_out", "visual": {"character": "people", "action": "Shops used demonstrations to attract customers, and newspapers printed program information.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["storefront", "radio_receiver", "newspaper"]}},
+      {"narration": "The schedule of broadcasts began to influence household routines.", "camera": "pan_right", "visual": {"character": "none", "action": "The schedule of broadcasts began to influence household routines.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "wall_clock", "calendar"]}},
+      {"narration": "A particular program could become an appointment, something people planned to hear rather than merely encountering by chance.", "camera": "pan_up", "visual": {"character": "people", "action": "A particular program could become an appointment, something people planned to hear rather than merely encountering by chance.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "calendar", "family"]}},
+      {"narration": "The technology was not equally available to every household.", "camera": "pan_down", "visual": {"character": "none", "action": "The technology was not equally available to every household.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "simple_wooden_house"]}},
+      {"narration": "Receivers cost money, reception varied by location, and the quality of equipment differed.", "camera": "zoom_in", "visual": {"character": "people", "action": "Receivers cost money, reception varied by location, and the quality of equipment differed.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "rural_house"]}},
+      {"narration": "Some people listened in stores or other public spaces before owning a set.", "camera": "pan_left", "visual": {"character": "none", "action": "Some people listened in stores or other public spaces before owning a set.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["storefront", "radio_receiver", "public_listeners"]}},
+      {"narration": "Early radio should not be imagined as a universal household possession appearing overnight.", "camera": "zoom_out", "visual": {"character": "none", "action": "Early radio should not be imagined as a universal household possession appearing overnight.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room"]}},
+      {"narration": "Its spread was rapid, but uneven.", "camera": "pan_right", "visual": {"character": "none", "action": "Its spread was rapid, but uneven.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "country_road"]}},
+      {"narration": "The 1920s radio boom also created a new kind of audience.", "camera": "pan_up", "visual": {"character": "people", "action": "The 1920s radio boom also created a new kind of audience.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family"]}},
+      {"narration": "Listeners in different towns could hear the same broadcast, creating a shared experience across distance.", "camera": "pan_down", "visual": {"character": "people", "action": "Listeners in different towns could hear the same broadcast, creating a shared experience across distance.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room_furniture"]}},
+      {"narration": "The sound might be imperfect, interrupted by static, or difficult to tune, but the basic possibility was extraordinary.", "camera": "zoom_in", "visual": {"character": "none", "action": "The sound might be imperfect, interrupted by static, or difficult to tune, but the basic possibility was extraordinary.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "tuning_dial", "headphones"]}},
+      {"narration": "A voice could enter a home without a visitor crossing the doorstep.", "camera": "pan_left", "visual": {"character": "none", "action": "A voice could enter a home without a visitor crossing the doorstep.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "front_door"]}},
+      {"narration": "Today, audio arrives through devices that are smaller and more portable.", "camera": "zoom_out", "visual": {"character": "none", "action": "Today, audio arrives through devices that are smaller and more portable.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "table"]}},
+      {"narration": "In the 1920s, receiving a broadcast often required a conspicuous machine, careful tuning, and a family willing to gather around it.", "camera": "pan_right", "visual": {"character": "people", "action": "In the 1920s, receiving a broadcast often required a conspicuous machine, careful tuning, and a family willing to gather around it.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family", "living_room_furniture"]}},
+      {"narration": "Radio made the outside world audible inside the home, changing not only entertainment but the ordinary meaning of being together in a room.", "camera": "pan_up", "visual": {"character": "people", "action": "Radio made the outside world audible inside the home, changing not only entertainment but the ordinary meaning of being together in a room.", "expression": "neutral", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family", "living_room_furniture"]}}
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 16:9 YouTube documentary thumbnail, photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Main focal subject: The rapid adoption of broadcast radio and the new household experience of listening to distant voices and performances. Communicate one instantly readable visual story with a strong silhouette, dramatic but historically plausible lighting, high contrast, uncluttered composition, and a clean negative-space area on the left for later text overlay. Keep all important objects away from that text area. No readable text, letters, logos, or watermarks.",
+      "action": "Warm 1920s living room: a family seated together around a large wooden radio receiver on a table, glowing vacuum tubes visible through the cabinet grille, soft lamplight, evening ambience; open uncluttered negative space on the LEFT side for text overlay; no readable text, no logos, no watermarks, no blood, no injuries.",
       "expression": "focused",
-      "background": "United States, 1920–1929",
-      "objects": [
-        "one unmistakable historical focal object",
-        "period-accurate environmental details"
-      ]
+      "background": "United States, 1920-1929",
+      "objects": ["radio_receiver", "family", "living_room_furniture"]
     }
   },
   "short": {
-    "title": "The Night Radio Entered American Homes #Shorts",
+    "title": "The Night Radio Entered American Homes",
     "narration": "In the 1920s, a voice could enter the living room without anyone crossing the doorstep. Radio receivers brought music, news, and performances from distant stations, though tuning often meant wrestling with static. The new medium spread astonishingly fast. Discover how radio turned the home into a listening space. What began as a technical curiosity quickly became a new way for households to share the same moment.",
     "description": "A short historical look at the rapid adoption of broadcast radio and the new household experience of listening to distant voices and performances. Watch the full documentary for the complete story.\n\nNote: The visual images in this video are AI-generated historical reconstructions, not genuine archival photographs.\n\nHistorical Sources\nSmithsonian Education: Hello, America — Radio Broadcast in the Years Before Television: https://www.smithsonianeducation.org/educators/lesson_plans/radio/ATZ_HelloAmerica_Fall1986.pdf",
-    "tags": [
-      "historical America",
-      "history shorts",
-      "everyday history"
-    ],
+    "tags": ["historical America", "history shorts", "everyday history"],
     "target_seconds": 30,
     "scenes": [
-      {
-        "narration": "In the 1920s, a voice could enter the living room without anyone crossing the doorstep.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "people",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Visualize this exact idea: In the 1920s, a voice could enter the living room without anyone crossing the doorstep. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
-      },
-      {
-        "narration": "Radio receivers brought music, news, and performances from distant stations, though tuning often meant wrestling with static.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Visualize this exact idea: Radio receivers brought music, news, and performances from distant stations, though tuning often meant wrestling with static. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
-      },
-      {
-        "narration": "The new medium spread astonishingly fast.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Visualize this exact idea: The new medium spread astonishingly fast. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
-      },
-      {
-        "narration": "Discover how radio turned the home into a listening space. What began as a technical curiosity quickly became a new way for households to share the same moment.",
-        "camera": "pan_down",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. Visualize this exact idea: Discover how radio turned the home into a listening space. Historically accurate setting and period objects, one clear action, cinematic natural lighting, strong vertical composition, no modern objects, no readable text, no logos, no watermark.",
-          "expression": "curious",
-          "background": "Historically accurate United States, 1920–1929",
-          "objects": [
-            "one central historically appropriate object",
-            "period-accurate environmental details"
-          ]
-        }
-      }
+      {"narration": "In the 1920s, a voice could enter the living room without anyone crossing the doorstep.", "camera": "zoom_out", "visual": {"character": "people", "action": "In the 1920s, a voice could enter the living room without anyone crossing the doorstep.", "expression": "curious", "background": "United States, 1920-1929", "objects": ["radio_receiver", "living_room"]}},
+      {"narration": "Radio receivers brought music, news, and performances from distant stations, though tuning often meant wrestling with static.", "camera": "pan_right", "visual": {"character": "none", "action": "Radio receivers brought music, news, and performances from distant stations, though tuning often meant wrestling with static.", "expression": "curious", "background": "United States, 1920-1929", "objects": ["radio_receiver", "tuning_dial", "headphones"]}},
+      {"narration": "The new medium spread astonishingly fast.", "camera": "pan_up", "visual": {"character": "none", "action": "The new medium spread astonishingly fast.", "expression": "curious", "background": "United States, 1920-1929", "objects": ["radio_receiver", "storefront"]}},
+      {"narration": "Discover how radio turned the home into a listening space. What began as a technical curiosity quickly became a new way for households to share the same moment.", "camera": "pan_down", "visual": {"character": "people", "action": "Discover how radio turned the home into a listening space.", "expression": "curious", "background": "United States, 1920-1929", "objects": ["radio_receiver", "family", "living_room_furniture"]}}
     ],
     "thumbnail_visual": {
       "character": "people",
-      "action": "Professional 9:16 vertical Short thumbnail, photorealistic historical reconstruction, 1920s, American homes, shops, and radio retail spaces across the United States. One unmistakable central focal subject that communicates The rapid adoption of broadcast radio and the new household experience of listening to distant voices and performances. immediately; dramatic historically appropriate lighting, simple background, clean upper or lower negative space for text overlay, no readable text, letters, logos, or watermarks.",
+      "action": "Warm 1920s living room: a family seated together around a large wooden radio receiver on a table, glowing vacuum tubes visible through the cabinet grille, soft lamplight, evening ambience; open uncluttered negative space on the LEFT side for text overlay; no readable text, no logos, no watermarks, no blood, no injuries.",
       "expression": "curious",
-      "background": "United States, 1920–1929",
-      "objects": [
-        "one central period-accurate object",
-        "historically appropriate background details"
-      ]
+      "background": "United States, 1920-1929",
+      "objects": ["radio_receiver", "family", "living_room_furniture"]
     }
   }
 }
