@@ -53,6 +53,12 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           TTS_VOICE: en-US-EricNeural
           YT_PRIVACY_STATUS: public
+          # Image QA: local checks always run (zero Cloudflare cost).
+          # Vision checks are opt-in and capped; set VISION_CHECK=0 to disable.
+          # 50 covers a full package (32–40 long + 4–6 short + 2 thumbnails).
+          VISION_CHECK: "1"
+          MAX_VISION_CALLS: "50"
+          MAX_REPAIRS: "1"
 
       - name: Commit package usage and history
         if: success()
